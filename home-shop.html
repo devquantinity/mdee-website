@@ -8,14 +8,14 @@
     <head>
         <meta charset="utf-8" />
         <link crossorigin="anonymous" href="https://cdn.prod.website-files.com" rel="preconnect" />
-        <title>Shop M’Dee — Penang Sauces, Cooking Pastes &amp; Sambal</title>
+        <title>M’DEE Products — Penang Sauces, Cooking Pastes &amp; Sambal</title>
         <meta
-            content="Browse the full M'Dee range: char koay teow sauce and paste, mee goreng mamak, nasi goreng kampung and sambal. Halal-certified, made in Penang since 2006."
+            content="Explore M’DEE cooking sauces, Penang-style cooking pastes, 45g sachets, sambal and value packs. Browse Shopee and TikTok Shop."
             name="description"
         />
         <meta content="M’Dee — Rahsia rasa ori Penang" property="og:title" />
         <meta
-            content="Browse the full M'Dee range: char koay teow sauce and paste, mee goreng mamak, nasi goreng kampung and sambal. Halal-certified, made in Penang since 2006."
+            content="Explore M’DEE cooking sauces, Penang-style cooking pastes, 45g sachets, sambal and value packs. Browse Shopee and TikTok Shop."
             property="og:description"
         />
         <meta content="https://www.mdeelicious.com/home-shop.html" property="og:url" />
@@ -26,7 +26,7 @@
         <meta content="M’Dee Sos Char Kuey Teow and Sos Mi Goreng Mamak bottles" property="og:image:alt" />
         <meta content="M’Dee — Rahsia rasa ori Penang" name="twitter:title" />
         <meta
-            content="Browse the full M'Dee range: char koay teow sauce and paste, mee goreng mamak, nasi goreng kampung and sambal. Halal-certified, made in Penang since 2006."
+            content="Explore M’DEE cooking sauces, Penang-style cooking pastes, 45g sachets, sambal and value packs. Browse Shopee and TikTok Shop."
             name="twitter:description"
         />
         <meta content="https://www.mdeelicious.com/asset/og-image.jpg" name="twitter:image" />
@@ -602,34 +602,20 @@
             .buy-tiktok {
                 border-color: rgba(74, 16, 20, 0.4);
             }
-            /* Styled food photography frames a quiet, readable centre. */
+            /* Approved Penang food artwork; headings and CTA remain real HTML. */
             .hero-bg-section {
                 position: relative;
                 isolation: isolate;
                 overflow: hidden;
-                background: #191817;
+                background-color: #191817;
+                background-image: url("asset/story/a_high_detail_appetizing_food_photography_layout.png");
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
             }
             .hero-bg-section::before,
             .hero-bg-section::after {
-                content: "";
-                position: absolute;
-                z-index: -1;
-                top: 0;
-                bottom: 0;
-                width: 44%;
-                background-repeat: no-repeat;
-                background-size: cover;
-                pointer-events: none;
-            }
-            .hero-bg-section::before {
-                left: 0;
-                background-image: linear-gradient(90deg, rgba(25, 24, 23, 0.05), rgba(25, 24, 23, 0.15) 38%, #191817 100%), url("asset/story/studio-noodles.jpg");
-                background-position: center, center 66%;
-            }
-            .hero-bg-section::after {
-                right: 0;
-                background-image: linear-gradient(90deg, #191817, rgba(25, 24, 23, 0.22) 62%, rgba(25, 24, 23, 0.12)), url("asset/story/studio-fried-rice.jpg");
-                background-position: center, center 72%;
+                content: none;
             }
             .hero-bg-section .hero-bg-title {
                 color: #fff5e6;
@@ -643,8 +629,6 @@
                 background: #ead8bd;
                 border-color: #ead8bd;
             }
-            /* Page hero on smaller screens: the template left a big empty
-               band above the headline */
             @media screen and (max-width: 991px) {
                 .hero-bg-section {
                     padding-top: 56px;
@@ -654,18 +638,9 @@
             @media screen and (max-width: 767px) {
                 .hero-bg-section {
                     padding-top: 38px;
-                    padding-bottom: 44px;
-                }
-                .hero-bg-section::before,
-                .hero-bg-section::after {
-                    width: 58%;
-                    opacity: 0.55;
-                }
-                .hero-bg-section::before {
-                    left: -8%;
-                }
-                .hero-bg-section::after {
-                    right: -8%;
+                    padding-bottom: calc(50vw + 28px);
+                    background-size: 100% auto;
+                    background-position: center bottom;
                 }
                 .button.hero-button {
                     margin-top: 28px;
@@ -912,17 +887,20 @@
                 object-fit: cover;
             }
             #hawker-story .story-image-1 {
-                aspect-ratio: 9 / 10;
-                object-position: center 72%;
+                aspect-ratio: 4 / 3;
+                object-position: center 60%;
             }
             #hawker-story .story-image-2 {
                 width: calc(100% - 30px);
-                aspect-ratio: 8 / 7;
-                object-position: center 68%;
+                aspect-ratio: 3 / 2;
+                object-position: center;
             }
             #hawker-story .story-image-3 {
-                aspect-ratio: 4 / 5;
-                object-position: center 78%;
+                aspect-ratio: 1 / 1;
+                object-position: center 60%;
+            }
+            #hawker-story .section-title h2 {
+                text-wrap: balance;
             }
             .story-photo-credits {
                 margin-top: 18px;
@@ -944,6 +922,149 @@
                 text-decoration: underline;
                 text-underline-offset: 2px;
             }
+
+/* M'DEELICIOUS PRODUCTS CATALOG — additive styles; preserve Webflow navbar/footer */
+.catalog-eyebrow {font-weight:700;font-size:12px;letter-spacing:.17em;color:#7a4446;text-transform:uppercase;margin-bottom:10px}
+.catalog-intro {max-width:690px;margin:14px auto 28px;color:#63474a;font-size:16px;line-height:1.65}
+.catalog-filters {display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 auto 22px;max-width:1000px}
+.catalog-filter {font-family:inherit;display:inline-flex;align-items:center;justify-content:center;border:1px solid #d7c1b8;background:#fffdf9;color:#4a1014;border-radius:100px;padding:11px 17px;font-size:14px;line-height:1.2;font-weight:600;white-space:nowrap;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.catalog-filter:hover,.catalog-filter:focus-visible {border-color:#4a1014;background:#f7eee8;color:#4a1014;outline-offset:3px}
+.catalog-filter.is-active {background:#4a1014;color:#fff;border-color:#4a1014}
+.catalog-bundles-link {background:#f6e9df}
+.catalog-count {text-align:center;color:#786061;font-size:13px;margin:0 0 24px}
+.catalog-item[hidden] {display:none!important}
+.grid-product .catalog-item {min-width:0}
+.grid-product .catalog-item .product-item {overflow:hidden;border:1px solid rgba(74,16,20,.17);border-radius:12px;background:white;box-shadow:0 4px 18px rgba(74,16,20,.035);transition:transform .2s,box-shadow .2s}
+.grid-product .catalog-item .product-item:hover {transform:translateY(-3px);box-shadow:0 14px 30px rgba(74,16,20,.10)}
+.grid-product .catalog-item .product-image-wrap {aspect-ratio:1/1;overflow:hidden;min-height:0;width:100%;border-radius:0;background:#f7eee7}
+.grid-product .catalog-item .product-image {display:block;width:100%;height:100%;object-fit:cover;transition:transform .28s}
+.grid-product .catalog-item .product-item:hover .product-image {transform:scale(1.025)}
+.grid-product .catalog-item .product-info {padding:20px 20px 0}
+.grid-product .catalog-item .product-name {font-size:20px;line-height:1.3;font-family:'Nuosu SIL',Georgia,serif;color:#4a1014;margin:0 0 4px}
+.catalog-variant {font-weight:700;color:#7b3e3f;font-size:13px;margin:6px 0 12px}
+.catalog-description {color:#765f60;font-size:14px;line-height:1.55;margin:0 0 8px}
+.grid-product .catalog-item .buy-row {margin-top:auto;padding:16px 20px 20px;gap:9px}
+.grid-product .catalog-item .buy-btn {font-size:13px;font-weight:600;min-height:43px;text-align:center;border-radius:7px;white-space:normal}
+.catalog-footnote {margin:26px auto 0;text-align:center;font-size:12px;color:#8e7372;max-width:750px}
+.catalog-link-note {font-size:12px;line-height:1.5;color:#765f60;padding:0 20px;margin:10px 0 0;text-align:center}
+#combo-packs .grid-meal {gap:24px}
+#combo-packs .catalog-combo-card {overflow:hidden;border:1px solid rgba(74,16,20,.16);border-radius:12px;box-shadow:0 4px 16px rgba(74,16,20,.05)}
+#combo-packs .catalog-combo-card .product-meal-image-wrap {border-radius:0;aspect-ratio:4/3}
+#combo-packs .catalog-combo-card .product-meal-image {object-fit:cover}
+#combo-packs .catalog-combo-card .product-meal-detail {padding:18px 20px 12px}
+#combo-packs .catalog-combo-card .product-meal-title {font-family:'Nuosu SIL',Georgia,serif;font-size:22px;line-height:1.27;margin:7px 0 4px}
+#combo-packs .catalog-combo-tag {display:inline-block;border-radius:30px;color:#7b3e3f;background:#f8ece4;padding:5px 11px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+#combo-packs .catalog-combo-card .button.product-button {display:block;width:calc(100% - 40px);box-sizing:border-box;margin:10px 20px 20px;padding:12px 16px;text-align:center;border-radius:7px}
+#combo-packs .catalog-combo-card .buy-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:auto;padding:16px 20px 20px;width:100%;box-sizing:border-box}
+#combo-packs .catalog-combo-card .buy-btn {box-sizing:border-box;min-width:0;width:100%;min-height:44px;white-space:normal;text-align:center;font-size:13px;font-weight:600;border-radius:7px}
+@media(max-width:600px){#combo-packs .catalog-combo-card .buy-row{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:767px) { .catalog-filters {justify-content:flex-start;gap:8px}.catalog-filter{font-size:12px;padding:10px 13px}.catalog-intro{font-size:14px} .grid-product .catalog-item .product-name{font-size:18px} }
+@media (max-width:479px) { .grid-product .catalog-item .buy-row{flex-direction:column}.grid-product .catalog-item .buy-btn{width:100%} }
+
+            /* Products QA v2 — responsive marketplace buttons.
+               Webflow's card/button sizing must never push the second action
+               beyond the edge of a product card. Grid tracks explicitly shrink. */
+            .grid-product .catalog-item .buy-row {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                width: 100%;
+                min-width: 0;
+                box-sizing: border-box;
+                gap: 9px;
+            }
+            .grid-product .catalog-item .buy-row > .buy-btn {
+                display: flex;
+                width: 100%;
+                max-width: 100%;
+                min-width: 0;
+                box-sizing: border-box;
+                flex: none;
+                margin: 0;
+                white-space: normal;
+                overflow-wrap: anywhere;
+                line-height: 1.35;
+                padding: 12px 8px;
+            }
+            @media screen and (max-width: 600px) {
+                .grid-product .catalog-item .buy-row {
+                    grid-template-columns: minmax(0, 1fr);
+                }
+                .grid-product .catalog-item .buy-row > .buy-btn {
+                    min-height: 44px;
+                }
+            }
+
+            /* Products QA v2 — one founder should not occupy the first column
+               of the Webflow template's four-person team grid. */
+            .team-section .grid-team-page {
+                display: flex;
+                justify-content: center;
+                align-items: start;
+                flex-wrap: wrap;
+                width: 100%;
+                max-width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+                gap: 0;
+            }
+            .team-section .grid-team-page > .w-dyn-item {
+                flex: 0 1 480px;
+                width: min(100%, 480px);
+                min-width: 0;
+            }
+            .team-section .team-item {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                max-width: 480px;
+                margin: 0 auto;
+                text-align: center;
+            }
+            .team-section .team-image-wrap {
+                width: min(100%, 330px);
+                max-width: 330px;
+                border: none;
+                border-radius: 170px 170px 12px 12px;
+                background-color: #f6eee7;
+                overflow: hidden;
+            }
+            .team-section .team-image.round {
+                display: block;
+                width: 100%;
+                height: auto;
+                aspect-ratio: 4 / 5;
+                object-fit: cover;
+                object-position: center 25%;
+                border: none;
+                border-radius: 170px 170px 12px 12px;
+            }
+            .team-section .team-title {
+                max-width: 100%;
+                margin: 22px 0 10px;
+                font-size: clamp(24px, 2.5vw, 32px);
+                line-height: 1.3;
+                overflow-wrap: normal;
+            }
+            .team-section .team-item > p {
+                max-width: 100%;
+                margin: 0;
+                line-height: 1.5;
+            }
+            @media screen and (max-width: 479px) {
+                .team-section .grid-team-page > .w-dyn-item {
+                    flex-basis: 100%;
+                }
+                .team-section .team-image-wrap {
+                    width: min(100%, 290px);
+                }
+                .team-section .team-title {
+                    font-size: 25px;
+                }
+            }
+
+            /* The hero CTA jumps to the catalogue without reloading the page. */
+            #range { scroll-margin-top: 32px; }
         </style>
     </head>
     <body>
@@ -974,9 +1095,9 @@
                     /></a>
                     <div class="nav-button-wrap" id="w-node-_7e1b0c2e-5e38-0a09-6d7a-0a8659b16667-59b16659">
                         <a
-                            aria-label="WhatsApp M’Dee on 016-4432630"
+                            aria-label="Contact M’Dee"
                             class="nav-wa"
-                            href="https://wa.me/60164432630"
+                            href="contact.html"
                             rel="noopener"
                             target="_blank"
                             ><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -987,7 +1108,7 @@
                                     d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.28-1.38a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23a8.23 8.23 0 0 1 8.23 8.24c0 4.54-3.69 8.22-8.23 8.22z"
                                 />
                             </svg>
-                            <span>016-4432630</span></a
+                            <span>011-5697 6811</span></a
                         >
                         <a class="button-dark w-button" href="/home-shop.html">Shop products</a>
                         <div class="nav-social">
@@ -1469,7 +1590,7 @@
                         Real Penang
                     </h1>
                 </div>
-                <a class="button hero-button w-button" href="/home-shop.html">Shop the range</a>
+                <a class="button hero-button w-button" href="#range">Shop the range</a>
             </div>
         </div>
         <div class="statistic-section">
@@ -1503,17 +1624,9 @@
                         <img
                             alt=""
                             loading="lazy"
-                            src="asset/icons/no-seasoning.png"
-                        />
-                        <h6 class="marquee-title">No extra <br />seasoning</h6>
-                    </div>
-                    <div class="marquee-item">
-                        <img
-                            alt=""
-                            loading="lazy"
                             src="asset/icons/clock.png"
                         />
-                        <h6 class="marquee-title">Ready in <br />10 minutes</h6>
+                        <h6 class="marquee-title">Quick, easy<br />&amp; delicious</h6>
                     </div>
                     <div class="marquee-item">
                         <img
@@ -1537,7 +1650,7 @@
                             loading="lazy"
                             src="asset/icons/bottle-up.png"
                         />
-                        <h6 class="marquee-title">20,000+ bottles <br />sold online</h6>
+                        <h6 class="marquee-title">Discover our <br />online favourites</h6>
                     </div>
                     <div class="marquee-item">
                         <img
@@ -1561,7 +1674,7 @@
                             loading="lazy"
                             src="asset/icons/shop.png"
                         />
-                        <h6 class="marquee-title">Sold at Mydin <br />&amp; Sunshine</h6>
+                        <h6 class="marquee-title">Shop online <br />with us</h6>
                     </div>
                 </div>
                 <div class="marquee-text" data-w-id="f9c43193-fa3f-ba57-c872-cffd709e0df5">
@@ -1593,17 +1706,9 @@
                         <img
                             alt=""
                             loading="lazy"
-                            src="asset/icons/no-seasoning.png"
-                        />
-                        <h6 class="marquee-title">No extra <br />seasoning</h6>
-                    </div>
-                    <div class="marquee-item">
-                        <img
-                            alt=""
-                            loading="lazy"
                             src="asset/icons/clock.png"
                         />
-                        <h6 class="marquee-title">Ready in <br />10 minutes</h6>
+                        <h6 class="marquee-title">Quick, easy<br />&amp; delicious</h6>
                     </div>
                     <div class="marquee-item">
                         <img
@@ -1627,7 +1732,7 @@
                             loading="lazy"
                             src="asset/icons/bottle-up.png"
                         />
-                        <h6 class="marquee-title">20,000+ bottles <br />sold online</h6>
+                        <h6 class="marquee-title">Discover our <br />online favourites</h6>
                     </div>
                     <div class="marquee-item">
                         <img
@@ -1651,212 +1756,170 @@
                             loading="lazy"
                             src="asset/icons/shop.png"
                         />
-                        <h6 class="marquee-title">Sold at Mydin <br />&amp; Sunshine</h6>
+                        <h6 class="marquee-title">Shop online <br />with us</h6>
                     </div>
                 </div>
             </div>
         </div>
         <div class="product-section section-spacing" id="range">
-            <div class="container w-container">
-                <div class="section-title text-center"><h2>Explore our range</h2></div>
-                <div class="w-dyn-list">
-                    <div class="grid-product w-dyn-items" role="list">
-                            <div class="w-dyn-item" role="listitem">
-                                <div class="product-item w-inline-block" data-w-id="12e1bb46-229f-9c47-a080-b16234dc9c85">
-                                    <div class="product-image-wrap">
-                                        <img alt="Sos Char Kuey Teow 1.5kg" class="product-image" loading="lazy" src="asset/1%20BOTOL%20SOS%20CKT%201.5KG%20BG%20MERAH%20OREN.png" />
-                                    </div>
-                                    <div class="product-info">
-                                        <div class="product-name">Sos Char Kuey Teow 1.5kg</div>
-                                        <div class="product-calories">
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Size</div>
-                                        <div>1.5 kg</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Halal</div>
-                                        <div>JAKIM</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Cert</div>
-                                        <div>MeSTI</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">For</div>
-                                        <div>Char Koay Teow</div>
-                                    </div>
-                                        </div>
-                                    </div>
-                                    <div class="buy-row">
-                                        <a class="buy-btn buy-shopee" href="https://my.shp.ee/dMm5i1A3" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a4 4 0 0 0-4 4v1H5.6a1 1 0 0 0-1 .92l-1.1 12.5A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.58L19.4 7.92a1 1 0 0 0-1-.92H16V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v1h-4V6a2 2 0 0 1 2-2zm0 7c1.9 0 3.2.8 3.2 2.1 0 1.2-.9 1.9-2.6 2.3-1.2.3-1.6.6-1.6 1 0 .4.4.7 1.2.7.7 0 1.4-.2 2.1-.6l.7 1.4c-.9.5-1.9.7-2.9.7-1.9 0-3.1-.9-3.1-2.2 0-1.2.9-1.9 2.6-2.3 1.2-.3 1.6-.5 1.6-1s-.5-.7-1.3-.7c-.7 0-1.4.2-2 .5l-.7-1.4c.9-.4 1.8-.5 2.8-.5z"/></svg><span>Shopee</span></a>
-                                        <a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aqXgBSUf-x22WG/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12v-3.2a5.85 5.85 0 0 0-.78-.05 5.79 5.79 0 1 0 5.79 5.79V9.01a7.35 7.35 0 0 0 4.29 1.37V7.3a4.29 4.29 0 0 1-3.34-1.48z"/></svg><span>TikTok</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="w-dyn-item" role="listitem">
-                                <div class="product-item w-inline-block" data-w-id="12e1bb46-229f-9c47-a080-b16234dc9c85">
-                                    <div class="product-image-wrap">
-                                        <img alt="Perencah Char Koay Teow 1kg" class="product-image" loading="lazy" src="asset/POUCH%20PERENCAH%20CKT%201%20KG%20-%20CHAT%20GPT.png" />
-                                    </div>
-                                    <div class="product-info">
-                                        <div class="product-name">Perencah Char Koay Teow 1kg</div>
-                                        <div class="product-calories">
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Size</div>
-                                        <div>1 kg</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Halal</div>
-                                        <div>JAKIM</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Cert</div>
-                                        <div>MeSTI</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">For</div>
-                                        <div>Char Koay Teow</div>
-                                    </div>
-                                        </div>
-                                    </div>
-                                    <div class="buy-row">
-                                        <a class="buy-btn buy-shopee" href="https://my.shp.ee/HSoeJk7W" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a4 4 0 0 0-4 4v1H5.6a1 1 0 0 0-1 .92l-1.1 12.5A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.58L19.4 7.92a1 1 0 0 0-1-.92H16V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v1h-4V6a2 2 0 0 1 2-2zm0 7c1.9 0 3.2.8 3.2 2.1 0 1.2-.9 1.9-2.6 2.3-1.2.3-1.6.6-1.6 1 0 .4.4.7 1.2.7.7 0 1.4-.2 2.1-.6l.7 1.4c-.9.5-1.9.7-2.9.7-1.9 0-3.1-.9-3.1-2.2 0-1.2.9-1.9 2.6-2.3 1.2-.3 1.6-.5 1.6-1s-.5-.7-1.3-.7c-.7 0-1.4.2-2 .5l-.7-1.4c.9-.4 1.8-.5 2.8-.5z"/></svg><span>Shopee</span></a>
-                                        <a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aash3qrf-CZSvQ/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12v-3.2a5.85 5.85 0 0 0-.78-.05 5.79 5.79 0 1 0 5.79 5.79V9.01a7.35 7.35 0 0 0 4.29 1.37V7.3a4.29 4.29 0 0 1-3.34-1.48z"/></svg><span>TikTok</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="w-dyn-item" role="listitem">
-                                <div class="product-item w-inline-block" data-w-id="12e1bb46-229f-9c47-a080-b16234dc9c85">
-                                    <div class="product-image-wrap">
-                                        <img alt="Perencah Char Koay Teow 250g" class="product-image" loading="lazy" src="asset/1%20BOTOL%20PES%20CKT%20250G%20-%20CHATGPT%201.png" />
-                                    </div>
-                                    <div class="product-info">
-                                        <div class="product-name">Perencah Char Koay Teow 250g</div>
-                                        <div class="product-calories">
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Size</div>
-                                        <div>250 g</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Halal</div>
-                                        <div>JAKIM</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Cert</div>
-                                        <div>MeSTI</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">For</div>
-                                        <div>Char Koay Teow</div>
-                                    </div>
-                                        </div>
-                                    </div>
-                                    <div class="buy-row">
-                                        <a class="buy-btn buy-shopee" href="https://my.shp.ee/pDZST86t" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a4 4 0 0 0-4 4v1H5.6a1 1 0 0 0-1 .92l-1.1 12.5A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.58L19.4 7.92a1 1 0 0 0-1-.92H16V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v1h-4V6a2 2 0 0 1 2-2zm0 7c1.9 0 3.2.8 3.2 2.1 0 1.2-.9 1.9-2.6 2.3-1.2.3-1.6.6-1.6 1 0 .4.4.7 1.2.7.7 0 1.4-.2 2.1-.6l.7 1.4c-.9.5-1.9.7-2.9.7-1.9 0-3.1-.9-3.1-2.2 0-1.2.9-1.9 2.6-2.3 1.2-.3 1.6-.5 1.6-1s-.5-.7-1.3-.7c-.7 0-1.4.2-2 .5l-.7-1.4c.9-.4 1.8-.5 2.8-.5z"/></svg><span>Shopee</span></a>
-                                        <a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aRQWBDwp-pbpUI/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12v-3.2a5.85 5.85 0 0 0-.78-.05 5.79 5.79 0 1 0 5.79 5.79V9.01a7.35 7.35 0 0 0 4.29 1.37V7.3a4.29 4.29 0 0 1-3.34-1.48z"/></svg><span>TikTok</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="w-dyn-item" role="listitem">
-                                <div class="product-item w-inline-block" data-w-id="12e1bb46-229f-9c47-a080-b16234dc9c85">
-                                    <div class="product-image-wrap">
-                                        <img alt="Perencah Char Koay Teow 45g" class="product-image" loading="lazy" src="asset/1%20BOX%20PES%20CKT%20SACHET%2045G%20-%20CHATGPT%201.png" />
-                                    </div>
-                                    <div class="product-info">
-                                        <div class="product-name">Perencah Char Koay Teow 45g</div>
-                                        <div class="product-calories">
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Size</div>
-                                        <div>45 g</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Halal</div>
-                                        <div>JAKIM</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Cert</div>
-                                        <div>MeSTI</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">For</div>
-                                        <div>Char Koay Teow</div>
-                                    </div>
-                                        </div>
-                                    </div>
-                                    <div class="buy-row">
-                                        <a class="buy-btn buy-shopee" href="https://my.shp.ee/eDZK7UM7" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a4 4 0 0 0-4 4v1H5.6a1 1 0 0 0-1 .92l-1.1 12.5A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.58L19.4 7.92a1 1 0 0 0-1-.92H16V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v1h-4V6a2 2 0 0 1 2-2zm0 7c1.9 0 3.2.8 3.2 2.1 0 1.2-.9 1.9-2.6 2.3-1.2.3-1.6.6-1.6 1 0 .4.4.7 1.2.7.7 0 1.4-.2 2.1-.6l.7 1.4c-.9.5-1.9.7-2.9.7-1.9 0-3.1-.9-3.1-2.2 0-1.2.9-1.9 2.6-2.3 1.2-.3 1.6-.5 1.6-1s-.5-.7-1.3-.7c-.7 0-1.4.2-2 .5l-.7-1.4c.9-.4 1.8-.5 2.8-.5z"/></svg><span>Shopee</span></a>
-                                        <a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5a3rEakJK-2m01t/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12v-3.2a5.85 5.85 0 0 0-.78-.05 5.79 5.79 0 1 0 5.79 5.79V9.01a7.35 7.35 0 0 0 4.29 1.37V7.3a4.29 4.29 0 0 1-3.34-1.48z"/></svg><span>TikTok</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="w-dyn-item" role="listitem">
-                                <div class="product-item w-inline-block" data-w-id="12e1bb46-229f-9c47-a080-b16234dc9c85">
-                                    <div class="product-image-wrap">
-                                        <img alt="Perencah Mi Goreng Mamak 250g" class="product-image" loading="lazy" src="asset/1%20BOTOL%20PES%20MGM%20250G%20-%20CHATGPT%201.png" />
-                                    </div>
-                                    <div class="product-info">
-                                        <div class="product-name">Perencah Mi Goreng Mamak 250g</div>
-                                        <div class="product-calories">
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Size</div>
-                                        <div>250 g</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Halal</div>
-                                        <div>JAKIM</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Cert</div>
-                                        <div>MeSTI</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">For</div>
-                                        <div>Mi Goreng Mamak</div>
-                                    </div>
-                                        </div>
-                                    </div>
-                                    <div class="buy-row">
-                                        <a class="buy-btn buy-shopee" href="https://my.shp.ee/QDzFAJRG" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a4 4 0 0 0-4 4v1H5.6a1 1 0 0 0-1 .92l-1.1 12.5A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.58L19.4 7.92a1 1 0 0 0-1-.92H16V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v1h-4V6a2 2 0 0 1 2-2zm0 7c1.9 0 3.2.8 3.2 2.1 0 1.2-.9 1.9-2.6 2.3-1.2.3-1.6.6-1.6 1 0 .4.4.7 1.2.7.7 0 1.4-.2 2.1-.6l.7 1.4c-.9.5-1.9.7-2.9.7-1.9 0-3.1-.9-3.1-2.2 0-1.2.9-1.9 2.6-2.3 1.2-.3 1.6-.5 1.6-1s-.5-.7-1.3-.7c-.7 0-1.4.2-2 .5l-.7-1.4c.9-.4 1.8-.5 2.8-.5z"/></svg><span>Shopee</span></a>
-                                        <a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5mYxHFG32-N6BwU/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12v-3.2a5.85 5.85 0 0 0-.78-.05 5.79 5.79 0 1 0 5.79 5.79V9.01a7.35 7.35 0 0 0 4.29 1.37V7.3a4.29 4.29 0 0 1-3.34-1.48z"/></svg><span>TikTok</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="w-dyn-item" role="listitem">
-                                <div class="product-item w-inline-block" data-w-id="12e1bb46-229f-9c47-a080-b16234dc9c85">
-                                    <div class="product-image-wrap">
-                                        <img alt="Perencah Nasi Goreng Kampung 230g" class="product-image" loading="lazy" src="asset/1%20BOTOL%20PES%20NGK%20250G%20-%20CHATGPT%202.png" />
-                                    </div>
-                                    <div class="product-info">
-                                        <div class="product-name">Perencah Nasi Goreng Kampung 230g</div>
-                                        <div class="product-calories">
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Size</div>
-                                        <div>230 g</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Halal</div>
-                                        <div>JAKIM</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">Cert</div>
-                                        <div>MeSTI</div>
-                                    </div>
-                                    <div class="product-calorie-item">
-                                        <div class="product-calorie-title">For</div>
-                                        <div>Nasi Goreng Kampung</div>
-                                    </div>
-                                        </div>
-                                    </div>
-                                    <div class="buy-row">
-                                        <a class="buy-btn buy-shopee" href="https://my.shp.ee/SYktcbyr" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a4 4 0 0 0-4 4v1H5.6a1 1 0 0 0-1 .92l-1.1 12.5A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.58L19.4 7.92a1 1 0 0 0-1-.92H16V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v1h-4V6a2 2 0 0 1 2-2zm0 7c1.9 0 3.2.8 3.2 2.1 0 1.2-.9 1.9-2.6 2.3-1.2.3-1.6.6-1.6 1 0 .4.4.7 1.2.7.7 0 1.4-.2 2.1-.6l.7 1.4c-.9.5-1.9.7-2.9.7-1.9 0-3.1-.9-3.1-2.2 0-1.2.9-1.9 2.6-2.3 1.2-.3 1.6-.5 1.6-1s-.5-.7-1.3-.7c-.7 0-1.4.2-2 .5l-.7-1.4c.9-.4 1.8-.5 2.8-.5z"/></svg><span>Shopee</span></a>
-                                        <a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5mSWBfkcj-UGO34/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.78.12v-3.2a5.85 5.85 0 0 0-.78-.05 5.79 5.79 0 1 0 5.79 5.79V9.01a7.35 7.35 0 0 0 4.29 1.37V7.3a4.29 4.29 0 0 1-3.34-1.48z"/></svg><span>TikTok</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                                            </div>
-                </div>
-            </div>
-        </div>
+  <div class="container w-container">
+    <div class="section-title text-center"><p class="catalog-eyebrow">M’DEE • OUR PRODUCTS</p><h2>Explore our range</h2>
+      <p class="catalog-intro">From our signature Penang cooking sauces and pastes to fragrant sambal — find the right M’DEE flavour for your kitchen.</p></div>
+    <nav class="catalog-filters" aria-label="Filter products by category">
+      <button class="catalog-filter is-active" type="button" data-filter="all" aria-pressed="true">All products</button>
+      <button class="catalog-filter" type="button" data-filter="sos" aria-pressed="false">Cooking sauces</button>
+      <button class="catalog-filter" type="button" data-filter="pes" aria-pressed="false">Cooking pastes</button>
+      <button class="catalog-filter" type="button" data-filter="sachet" aria-pressed="false">45g sachets</button>
+      <button class="catalog-filter" type="button" data-filter="sambal" aria-pressed="false">Sambal</button>
+      <a class="catalog-filter catalog-bundles-link" href="#combo-packs">Value packs</a>
+    </nav>
+    <p class="catalog-count" id="catalog-results" aria-live="polite">19 products</p>
+    <div class="w-dyn-list"><div class="grid-product w-dyn-items" role="list">
+<div class="w-dyn-item catalog-item" role="listitem" data-category="sos">
+ <article class="product-item" aria-label="Sos Char Kuey Teow — 350 g · Bottle">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sos Char Kuey Teow — 350 g · Bottle" loading="lazy" src="asset/1%20BOTOL%20SOS%20CKT%20350G%20-%20CHATGPT%201.png" /></div>
+  <div class="product-info"><div class="product-name">Sos Char Kuey Teow</div>
+   <p class="catalog-variant">350 g · Bottle</p>
+   <p class="catalog-description">Penang-style cooking sauce for a flavourful plate of Char Kuey Teow.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/MDEE-CHAR-KOAY-KUEY-TEOW-SAUCE-350G-i.1351905349.26323502627?extraParams=%7B%22display_model_id%22%3A218146752378%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasb-mdmxsb74odhk5f" target="_blank" rel="noopener noreferrer" title="Sos Char Kuey Teow — 350 g · Bottle; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/mdee-char-koay-kuey-teow-sauce-350g-sos-lazat-halal-pati-pekat/1729572219189364747" target="_blank" rel="noopener noreferrer" title="Sos Char Kuey Teow — 350 g · Bottle; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sos">
+ <article class="product-item" aria-label="Sos Char Kuey Teow — 1.5 kg · Bottle">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sos Char Kuey Teow — 1.5 kg · Bottle" loading="lazy" src="asset/1%20BOTOL%20SOS%20CKT%201.5KG%20BG%20MERAH%20OREN.png" /></div>
+  <div class="product-info"><div class="product-name">Sos Char Kuey Teow</div>
+   <p class="catalog-variant">1.5 kg · Bottle</p>
+   <p class="catalog-description">Larger bottle suited to frequent cooking and food-service use.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;DEE-PATI-SOS-CHAR-KOAY-TEOW-1.5KG-i.1351905349.28223464513?extraParams=%7B%22display_model_id%22%3A252464495300%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7ras8-md95cxxbqkg3cf" target="_blank" rel="noopener noreferrer" title="Sos Char Kuey Teow — 1.5 kg · Bottle; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aqXgBSUf-x22WG/" target="_blank" rel="noopener noreferrer" title="Sos Char Kuey Teow — 1.5 kg · Bottle; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sos">
+ <article class="product-item" aria-label="Sos Mi Goreng Mamak — 350 g · Bottle">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sos Mi Goreng Mamak — 350 g · Bottle" loading="lazy" src="asset/1%20BOTOL%20SOS%20MGM%20350G%20-%20CHATGPT%202.png" /></div>
+  <div class="product-info"><div class="product-name">Sos Mi Goreng Mamak</div>
+   <p class="catalog-variant">350 g · Bottle</p>
+   <p class="catalog-description">Cooking sauce for delicious Penang-style Mi Goreng Mamak.</p></div>
+  <p class="catalog-link-note">TikTok opens a related mixed sauce pack; check flavours and quantity.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/MDEE-MEE-GORENG-MAMAK-SAUCE-350G-Cooking-i.1351905349.25540463781?extraParams=%7B%22display_model_id%22%3A198146765246%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasl-mdmxi441uzi05c" target="_blank" rel="noopener noreferrer" title="Sos Mi Goreng Mamak — 350 g · Bottle; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/sos-char-koay-kuey-teow-dan-mi-goreng-mamak-halal-sedap-ekonomikal/1729595920791013387" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens a related mixed sauce pack; check flavours and quantity.">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="pes">
+ <article class="product-item" aria-label="Pes Char Koay Teow — 250 g · Jar">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Pes Char Koay Teow — 250 g · Jar" loading="lazy" src="asset/products/pes-ckt-250g-tiktok.webp" /></div>
+  <div class="product-info"><div class="product-name">Pes Char Koay Teow</div>
+   <p class="catalog-variant">250 g · Jar</p>
+   <p class="catalog-description">Our signature cooking paste for Char Koay Teow at home.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Perencah-Char-Koay-Kuey-Teow-Penang-250g-BOTOL-PLASTIK-i.1351905349.27373445258?extraParams=%7B%22display_model_id%22%3A252463145444%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820li-mqzhigev01s50d" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 250 g · Jar; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aRQWBDwp-pbpUI/" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 250 g · Jar; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="pes">
+ <article class="product-item" aria-label="Pes Char Koay Teow — 1 kg · Bottle">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Pes Char Koay Teow — 1 kg · Bottle" loading="lazy" src="asset/products/pes-ckt-1kg-bottle-tiktok.webp" /></div>
+  <div class="product-info"><div class="product-name">Pes Char Koay Teow</div>
+   <p class="catalog-variant">1 kg · Bottle</p>
+   <p class="catalog-description">Family or business-size cooking paste, packed in a bottle.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;DEE-Perencah-Char-Koay-Teow-1.0-KG-BOTTLE-i.1351905349.42709287250?extraParams=%7B%22display_model_id%22%3A275777646737%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820ld-mj9yvyyxrk76e2" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 1 kg · Bottle; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aash3qrf-CZSvQ/" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 1 kg · Bottle; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="pes">
+ <article class="product-item" aria-label="Pes Mi Goreng Mamak — 250 g · Jar">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Pes Mi Goreng Mamak — 250 g · Jar" loading="lazy" src="asset/products/pes-mgm-250g-tiktok.webp" /></div>
+  <div class="product-info"><div class="product-name">Pes Mi Goreng Mamak</div>
+   <p class="catalog-variant">250 g · Jar</p>
+   <p class="catalog-description">Traditional-inspired Mamak noodle paste with rich, bold flavour.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Perencah-Mee-Goreng-Mamak-Penang-250g-BOTOL-PLASTIK-i.1351905349.26023550526?extraParams=%7B%22display_model_id%22%3A215720243205%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820lg-msaoqiqsl81v09" target="_blank" rel="noopener noreferrer" title="Pes Mi Goreng Mamak — 250 g · Jar; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/1729593260674484235?_d=eglc71mhjcd8l0&amp;_svg=1&amp;checksum=4cfa39c06932a5993c35d0ae4dbd649b5accbcf4e5d6ca7e6faae841a7fd191a&amp;encode_params=MIIBUwQMBauCpdtqxEnTIxp5BIIBL9be9qYkO39pvkc5gIPo0CjRHN27mO73gbCImgJfmQ2PQtg1SBszWUPQCx7x1ubM0Z82nHTnoEsvSfsN9GbNflJ7ih4Pu1lrxQAoPir3OcFERP1I-1O88F1uif4NT-UHoAh3IO-HhOcXd3kZ4QjwyyGbNv5aFjwX_PWDyENHN_RSX9M14V8_hsaZnlX82NrU7XI3YnTowtPmR1M7YIMeQN55CD7wzlDx8jpie-_L7WOMqd1fPEW7iISw8Bpa-ugaXoW_wmW0j7v_rSajF_gO1UTF-rsK-PCl-usWVKt8KVRHzkybq3KeWOuZ6hoUHhcZkah14XnEbnAvnuDsqklVYYhTwmqUdcXzBP_POBTksQR3rOpMjtF1TDYdT5W5dYmdJb_tZAm0PkENMYObW2jv-QQQhkt2iZG31PlLb5JkA6aE5A%3D%3D&amp;og_info=%7B%22title%22%3A%22M%27DEE+Perencah+Mi+Goreng+Mamak++Penang+250g%28KECIL%29+%5C%2F+1.0kg+%28BESAR%29%22%2C%22image%22%3A%22https%3A%5C%2F%5C%2Fp16-oec-sg.ibyteimg.com%5C%2Ftos-alisg-i-aphluv4xwc-sg%5C%2F7ebb593996604fa88618132694d02b7f~tplv-aphluv4xwc-resize-webp%3A260%3A260.webp%3Fdr%3D15582%26t%3D555f072d%26ps%3D933b5bde%26shp%3D7745054a%26shcp%3D9b759fb9%26idc%3Dmy2%26from%3D2001012042%22%7D&amp;panel_source_v2=share_panel&amp;sec_user_id=MS4wLjABAAAAzjUDrTfn769w94gxf00kEMzoaTvyL-jbZc-4puFEuwnKs4m_thQWpGqZc-hcwzKy&amp;share_app_id=1180&amp;share_enter_from=&amp;share_link_id=65B38DE6-33B4-4B9C-8DDA-CEC4D993AB81&amp;share_region=MY&amp;social_share_type=15×tamp=1789044189&amp;trackParams=%7B%22source_page_type%22%3A%22product_share%22%2C%22traffic_source%22%3A7%2C%22enter_from_info%22%3A%22product_share_outside%22%2C%22device_id%22%3A%227427661945001821717%22%2C%22enable_shop_tab_popup%22%3A1%2C%22traffic_source_list%22%3A%5B7%5D%7D&amp;tt_from=copy&amp;u_code=DGI8GI0%3A3CEH2J&amp;ug_btm=b1478%2Cb6661&amp;unique_id=movros1&amp;user_id=6920618913362084866&amp;utm_campaign=client_share&amp;utm_medium=ios&amp;utm_source=copy" target="_blank" rel="noopener noreferrer" title="Pes Mi Goreng Mamak — 250 g · Jar; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="pes">
+ <article class="product-item" aria-label="Pes Char Koay Teow — 250 g · Pouch">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Pes Char Koay Teow — 250 g · Pouch" loading="lazy" src="asset/1%20POUCH%20PES%20CKT%20250G%20-%20CHATGPT%201.png" /></div>
+  <div class="product-info"><div class="product-name">Pes Char Koay Teow</div>
+   <p class="catalog-variant">250 g · Pouch</p>
+   <p class="catalog-description">A convenient pouch version of our Char Koay Teow cooking paste.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/PERENCAH-CHAR-KOAY-TEOW-PENANG-250g-STAND-UP-POUCH-Cooking-Paste-i.1351905349.26123493189?extraParams=%7B%22display_model_id%22%3A223706123856%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasc-mdbzblv31q8lde" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 250 g · Pouch; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aash3qrf-CZSvQ/" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 250 g · Pouch; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="pes">
+ <article class="product-item" aria-label="Pes Mi Goreng Mamak — 250 g · Pouch">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Pes Mi Goreng Mamak — 250 g · Pouch" loading="lazy" src="asset/1%20POUCH%20PES%20MGM%20250G%20-%20CHATGPT%201.png" /></div>
+  <div class="product-info"><div class="product-name">Pes Mi Goreng Mamak</div>
+   <p class="catalog-variant">250 g · Pouch</p>
+   <p class="catalog-description">A handy pouch for cooking Penang-style Mi Goreng Mamak.</p></div>
+  <p class="catalog-link-note">TikTok opens the jar/bottle listing, not the pouch.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/PERENCAH-MI-GORENG-MAMAK-250g-STAND-UP-POUCH-Food-Instant-i.1351905349.28873450889?extraParams=%7B%22display_model_id%22%3A208145420988%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasi-mdc0wrmhrg7992" target="_blank" rel="noopener noreferrer" title="Pes Mi Goreng Mamak — 250 g · Pouch; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/1729593260674484235?_d=eglc71mhjcd8l0&amp;_svg=1&amp;checksum=4cfa39c06932a5993c35d0ae4dbd649b5accbcf4e5d6ca7e6faae841a7fd191a&amp;encode_params=MIIBUwQMBauCpdtqxEnTIxp5BIIBL9be9qYkO39pvkc5gIPo0CjRHN27mO73gbCImgJfmQ2PQtg1SBszWUPQCx7x1ubM0Z82nHTnoEsvSfsN9GbNflJ7ih4Pu1lrxQAoPir3OcFERP1I-1O88F1uif4NT-UHoAh3IO-HhOcXd3kZ4QjwyyGbNv5aFjwX_PWDyENHN_RSX9M14V8_hsaZnlX82NrU7XI3YnTowtPmR1M7YIMeQN55CD7wzlDx8jpie-_L7WOMqd1fPEW7iISw8Bpa-ugaXoW_wmW0j7v_rSajF_gO1UTF-rsK-PCl-usWVKt8KVRHzkybq3KeWOuZ6hoUHhcZkah14XnEbnAvnuDsqklVYYhTwmqUdcXzBP_POBTksQR3rOpMjtF1TDYdT5W5dYmdJb_tZAm0PkENMYObW2jv-QQQhkt2iZG31PlLb5JkA6aE5A%3D%3D&amp;og_info=%7B%22title%22%3A%22M%27DEE+Perencah+Mi+Goreng+Mamak++Penang+250g%28KECIL%29+%5C%2F+1.0kg+%28BESAR%29%22%2C%22image%22%3A%22https%3A%5C%2F%5C%2Fp16-oec-sg.ibyteimg.com%5C%2Ftos-alisg-i-aphluv4xwc-sg%5C%2F7ebb593996604fa88618132694d02b7f~tplv-aphluv4xwc-resize-webp%3A260%3A260.webp%3Fdr%3D15582%26t%3D555f072d%26ps%3D933b5bde%26shp%3D7745054a%26shcp%3D9b759fb9%26idc%3Dmy2%26from%3D2001012042%22%7D&amp;panel_source_v2=share_panel&amp;sec_user_id=MS4wLjABAAAAzjUDrTfn769w94gxf00kEMzoaTvyL-jbZc-4puFEuwnKs4m_thQWpGqZc-hcwzKy&amp;share_app_id=1180&amp;share_enter_from=&amp;share_link_id=65B38DE6-33B4-4B9C-8DDA-CEC4D993AB81&amp;share_region=MY&amp;social_share_type=15×tamp=1789044189&amp;trackParams=%7B%22source_page_type%22%3A%22product_share%22%2C%22traffic_source%22%3A7%2C%22enter_from_info%22%3A%22product_share_outside%22%2C%22device_id%22%3A%227427661945001821717%22%2C%22enable_shop_tab_popup%22%3A1%2C%22traffic_source_list%22%3A%5B7%5D%7D&amp;tt_from=copy&amp;u_code=DGI8GI0%3A3CEH2J&amp;ug_btm=b1478%2Cb6661&amp;unique_id=movros1&amp;user_id=6920618913362084866&amp;utm_campaign=client_share&amp;utm_medium=ios&amp;utm_source=copy" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens the jar/bottle listing, not the pouch.">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="pes">
+ <article class="product-item" aria-label="Pes Nasi Goreng Kampung — 230 g · Jar">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Pes Nasi Goreng Kampung — 230 g · Jar" loading="lazy" src="asset/1%20BOTOL%20PES%20NGK%20250G%20-%20CHATGPT%202.png" /></div>
+  <div class="product-info"><div class="product-name">Pes Nasi Goreng Kampung</div>
+   <p class="catalog-variant">230 g · Jar</p>
+   <p class="catalog-description">A savoury cooking paste created for Nasi Goreng Kampung.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/PERENCAH-NASI-GORENG-KAMPUNG-PEDAS-GILER-PASTE-230G-i.1351905349.28423443255?extraParams=%7B%22display_model_id%22%3A223703844061%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasg-mdby0zn4yii784" target="_blank" rel="noopener noreferrer" title="Pes Nasi Goreng Kampung — 230 g · Jar; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5mSWBfkcj-UGO34/" target="_blank" rel="noopener noreferrer" title="Pes Nasi Goreng Kampung — 230 g · Jar; please select the matching variant">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sachet">
+ <article class="product-item" aria-label="Perencah Char Koay Teow — 3 × 45 g · Sachets">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Perencah Char Koay Teow — 3 × 45 g · Sachets" loading="lazy" src="asset/products/perencah-ckt-3x45g-shopee.jpg" /></div>
+  <div class="product-info"><div class="product-name">Perencah Char Koay Teow</div>
+   <p class="catalog-variant">3 × 45 g · Sachets</p>
+   <p class="catalog-description">A pack of 3 sachets, 45 g each, for Char Koay Teow.</p></div>
+  <div class="buy-row"><a class="buy-btn buy-shopee" href="https://my.shp.ee/eDZK7UM7" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5a3rEakJK-2m01t/" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sachet">
+ <article class="product-item" aria-label="Perencah Char Koay Teow — 24 × 45 g · Box">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Perencah Char Koay Teow — 24 × 45 g · Box" loading="lazy" src="asset/products/perencah-ckt-24x45g-shopee.jpg" /></div>
+  <div class="product-info"><div class="product-name">Perencah Char Koay Teow</div>
+   <p class="catalog-variant">24 × 45 g · Box</p>
+   <p class="catalog-description">A box of 24 sachets, 45 g each, for Char Koay Teow.</p></div>
+  <p class="catalog-link-note">Shopee opens the 3-sachet pack, not the 24-sachet box.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://my.shp.ee/eDZK7UM7" target="_blank" rel="noopener noreferrer" data-link-match="related" title="Shopee opens the 3-sachet pack, not the 24-sachet box.">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5a3rEakJK-2m01t/" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sachet">
+ <article class="product-item" aria-label="Perencah Mi Goreng Mamak — 3 × 45 g · Sachets">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Perencah Mi Goreng Mamak — 3 × 45 g · Sachets" loading="lazy" src="asset/products/perencah-mgm-3x45g-shopee.jpg" /></div>
+  <div class="product-info"><div class="product-name">Perencah Mi Goreng Mamak</div>
+   <p class="catalog-variant">3 × 45 g · Sachets</p>
+   <p class="catalog-description">A pack of 3 sachets, 45 g each, for Mi Goreng Mamak.</p></div>
+  <p class="catalog-link-note">TikTok opens the single 45 g sachet listing; check quantity before buying.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/COMBO-3-PCS-MDEE-PERENCAH-SEGERA-MEE-GORENG-MAMAK-PASTE-45g-Food-Instant-perencah-mee-goreng-mamak-i.1351905349.28673459064?extraParams=%7B%22display_model_id%22%3A252464296707%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7ras8-mdmxjwlbi5agc3" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/perisa-segera-mee-goreng-mamak-45g-mudah-cepat-siap/1729572841271298059" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens the single 45 g sachet listing; check quantity before buying.">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sachet">
+ <article class="product-item" aria-label="Perencah Mi Goreng Mamak — 24 × 45 g · Box">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Perencah Mi Goreng Mamak — 24 × 45 g · Box" loading="lazy" src="asset/products/perencah-mgm-24x45g-shopee.jpg" /></div>
+  <div class="product-info"><div class="product-name">Perencah Mi Goreng Mamak</div>
+   <p class="catalog-variant">24 × 45 g · Box</p>
+   <p class="catalog-description">A box of 24 sachets, 45 g each, for Mi Goreng Mamak.</p></div>
+  <p class="catalog-link-note">TikTok opens the single 45 g sachet listing; check quantity before buying.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/PERENCAH-MEE-GORENG-MAMAK-SACHET-24-PCS-IN-BOX-Food-Instant-i.1351905349.26473502909?extraParams=%7B%22display_model_id%22%3A242466825746%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasf-mdcyclvzgnit0e" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/perisa-segera-mee-goreng-mamak-45g-mudah-cepat-siap/1729572841271298059" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens the single 45 g sachet listing; check quantity before buying.">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sachet">
+ <article class="product-item" aria-label="Perencah Nasi Goreng Kampung — 3 × 45 g · Sachets">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Perencah Nasi Goreng Kampung — 3 × 45 g · Sachets" loading="lazy" src="asset/products/perencah-ngk-3x45g-shopee.jpg" /></div>
+  <div class="product-info"><div class="product-name">Perencah Nasi Goreng Kampung</div>
+   <p class="catalog-variant">3 × 45 g · Sachets</p>
+   <p class="catalog-description">A pack of 3 sachets, 45 g each, for Nasi Goreng Kampung.</p></div>
+  <p class="catalog-link-note">TikTok opens the single 45 g sachet listing; check quantity before buying.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/COMBO-3-PCS-PERENCAH-SEGERA-NASI-GORENG-KAMPUNG-SACHET-45G-Pedas-Food-i.1351905349.26573444160?extraParams=%7B%22display_model_id%22%3A227271026983%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasl-mdmxjhp9x2yw28" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/perencah-segera-nasi-goreng-kampung-45g-mudah-pedas/1729572843643045899" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens the single 45 g sachet listing; check quantity before buying.">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sachet">
+ <article class="product-item" aria-label="Perencah Nasi Goreng Kampung — 24 × 45 g · Box">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Perencah Nasi Goreng Kampung — 24 × 45 g · Box" loading="lazy" src="asset/products/perencah-ngk-24x45g-shopee.jpg" /></div>
+  <div class="product-info"><div class="product-name">Perencah Nasi Goreng Kampung</div>
+   <p class="catalog-variant">24 × 45 g · Box</p>
+   <p class="catalog-description">A box of 24 sachets, 45 g each, for Nasi Goreng Kampung.</p></div>
+  <p class="catalog-link-note">TikTok opens the single 45 g sachet listing; check quantity before buying.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/PERENCAH-NASI-GORENG-KAMPUNG-SACHET-45G-X-24-PCS-i.1351905349.28723450908?extraParams=%7B%22display_model_id%22%3A168661380624%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasg-mdcydhhb8b9x78" target="_blank" rel="noopener noreferrer" title="Please select the matching pack quantity">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/perencah-segera-nasi-goreng-kampung-45g-mudah-pedas/1729572843643045899" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens the single 45 g sachet listing; check quantity before buying.">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sambal">
+ <article class="product-item" aria-label="Sambal Petai Bilis — 180 g · Jar">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sambal Petai Bilis — 180 g · Jar" loading="lazy" src="asset/1%20BOTOL%20SAMBAL%20PETAI%20BILIS%20180G%20-%20CHATGPT%203.png" /></div>
+  <div class="product-info"><div class="product-name">Sambal Petai Bilis</div>
+   <p class="catalog-variant">180 g · Jar</p>
+   <p class="catalog-description">A bold and savoury sambal with petai and anchovies.</p></div>
+  <p class="catalog-link-note">Shopee opens related Talang Masin 180 g sambal, not Petai Bilis.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;deelicious-Sambal-Pedas-Talang-Masin-180g-i.1351905349.27662170699?extraParams=%7B%22display_model_id%22%3A205414033144%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rase-mdljf8zrptu083" target="_blank" rel="noopener noreferrer" data-link-match="related" title="Shopee opens related Talang Masin 180 g sambal, not Petai Bilis.">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/1730169627928724491" target="_blank" rel="noopener noreferrer" data-link-match="exact_listing" title="Sambal Petai Bilis — 180 g · Jar">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sambal">
+ <article class="product-item" aria-label="Sambal Talang Masin — 180 g · Jar">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sambal Talang Masin — 180 g · Jar" loading="lazy" src="asset/1%20BOTOL%20SAMBAL%20TALANG%20MASIN%20180G%20-%20CHATGPT%201.png" /></div>
+  <div class="product-info"><div class="product-name">Sambal Talang Masin</div>
+   <p class="catalog-variant">180 g · Jar</p>
+   <p class="catalog-description">A spicy, savoury sambal with salted talang fish.</p></div>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;deelicious-Sambal-Pedas-Talang-Masin-180g-i.1351905349.27662170699?extraParams=%7B%22display_model_id%22%3A205414033144%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rase-mdljf8zrptu083" target="_blank" rel="noopener noreferrer" title="Sambal Talang Masin — 180 g · Jar; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/1730169621395047435" target="_blank" rel="noopener noreferrer" data-link-match="exact_listing" title="Sambal Talang Masin 180 g — matching product">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sambal">
+ <article class="product-item" aria-label="Sambal Tumis — 230 g · Jar">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sambal Tumis — 230 g · Jar" loading="lazy" src="asset/1%20BOTOL%20SAMBAL%20TUMIS%20230G%20-%20CHATGPT%201.png" /></div>
+  <div class="product-info"><div class="product-name">Sambal Tumis</div>
+   <p class="catalog-variant">230 g · Jar</p>
+   <p class="catalog-description">Rich and aromatic cooked sambal, ready to enjoy.</p></div>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/SAMBAL-SERBAGUNA-(READY-TO-EAT)-230G-i.1351905349.27173445952?extraParams=%7B%22display_model_id%22%3A158978518134%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasf-mdbx77z36dyd8a" target="_blank" rel="noopener noreferrer" data-link-match="exact_listing" title="Sambal Serbaguna 230g — matching product">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS95KYJ6B1Sab-HF6Pl/" target="_blank" rel="noopener noreferrer" data-link-match="exact_listing" title="M’DEE Sambal Serbaguna 230g — matching product">TikTok</a></div>
+ </article></div><div class="w-dyn-item catalog-item" role="listitem" data-category="sambal">
+ <article class="product-item" aria-label="Sambal Serbaguna — 60 g · Pouch">
+  <div class="product-image-wrap"><img class="product-image" alt="M’DEE Sambal Serbaguna — 60 g · Pouch" loading="lazy" src="asset/1%20POUCH%20SAMBAL%20SERBAGUNA%2060G%20-%20CHATGPT%201.png" /></div>
+  <div class="product-info"><div class="product-name">Sambal Serbaguna</div>
+   <p class="catalog-variant">60 g · Pouch</p>
+   <p class="catalog-description">Compact, versatile sambal for meals on the go.</p></div>
+  <p class="catalog-link-note">Shopee opens a related Petai Bilis + Talang Masin 60 g combo; flavour and pack size differ. TikTok: the matching product link is not yet verified; this purchase button is temporarily unavailable.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;deelicious-Combo-Sambal-Pedas-Talang-Masin-Petai-Bilis-60g-Makanan-Pedas-Food-sambal-petai-i.1351905349.29973443838?extraParams=%7B%22display_model_id%22%3A227271008433%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7ras8-mdmxgwvh4wg8e3" target="_blank" rel="noopener noreferrer" data-link-match="related" title="Shopee opens a related Petai Bilis + Talang Masin 60 g combo; flavour and pack size differ.">Shopee</a><span class="buy-btn buy-tiktok" role="link" aria-disabled="true" title="Correct product link not yet verified">TikTok — checking link</span></div>
+ </article></div></div></div>
+    <p class="catalog-footnote">Product variants and stock availability may differ between shops. Please confirm the current listing and pack size before ordering.</p>
+  </div></div>
         <div class="action-box-simple section-spacing-bottom" data-w-id="4c46673a-75cb-8f28-71e5-d8c75d6d1e09">
             <div class="container-full w-container">
                 <div class="w-layout-grid grid-action-box-simple">
@@ -1900,10 +1963,10 @@
                             <a class="button w-button" href="#range">Shop now</a>
                             <a
                                 class="button band-button-ghost w-button"
-                                href="https://wa.me/60164432630"
+                                href="contact.html"
                                 rel="noopener"
                                 target="_blank"
-                                >Order on WhatsApp</a
+                                >Contact us</a
                             >
                         </div>
                     </div>
@@ -1918,121 +1981,82 @@
                 </div>
             </div>
         </div>
-        <div class="product-section section-spacing-bottom">
-            <div class="container w-container">
-                <div class="section-title text-center"><h2>Combo sets</h2></div>
-                <div class="w-dyn-list">
-                    <div class="grid-meal w-dyn-items" role="list">
-                        <div class="w-dyn-item" role="listitem">
-                            <a
-                                class="product-meal w-inline-block"
-                                data-w-id="81fb2937-f12c-b8c8-eb26-e23ebe1c2c86"
-                                href="/home-shop.html"
-                                ><div class="product-meal-image-wrap">
-                                    <img
-                                        alt=""
-                                        class="product-meal-image"
-                                        data-wf-sku-bindings="%5B%7B%22from%22%3A%22f_main_image_4dr%22%2C%22to%22%3A%22src%22%7D%5D"
-                                        loading="lazy"
-                                        src="asset/COMBO%202%20SOS%20CKT%20350G%20-%20CHATGPT%201.png"
-                                        style="
-                                            -webkit-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0)
-                                                rotateY(0) rotateZ(0) skew(0, 0);
-                                            -moz-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            -ms-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                        "
-                                    />
-                                </div>
-                                <div class="product-meal-detail">
-                                    <div class="product-meal-title">Combo Sos Char Kuey Teow</div>
-                                    <p>2 &times; 350g bottles</p>
-                                    <p class="product-meal-content">For the household that goes through a bottle a month. Two of our best sellers in one set.</p>
-                                </div>
-                                <div class="button product-button">Order set</div></a
-                            >
-                        </div>
-                        <div class="w-dyn-item" role="listitem">
-                            <a
-                                class="product-meal w-inline-block"
-                                data-w-id="81fb2937-f12c-b8c8-eb26-e23ebe1c2c86"
-                                href="/home-shop.html"
-                                ><div class="product-meal-image-wrap">
-                                    <img
-                                        alt=""
-                                        class="product-meal-image"
-                                        data-wf-sku-bindings="%5B%7B%22from%22%3A%22f_main_image_4dr%22%2C%22to%22%3A%22src%22%7D%5D"
-                                        loading="lazy"
-                                        src="asset/COMBO%202%20BOTOL%20PERENCAH%20CKT%20MGM%20250G%20-%20CHATGPT%201.png"
-                                        style="
-                                            -webkit-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0)
-                                                rotateY(0) rotateZ(0) skew(0, 0);
-                                            -moz-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            -ms-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                        "
-                                    />
-                                </div>
-                                <div class="product-meal-detail">
-                                    <div class="product-meal-title">Combo Perencah CKT + Mi Goreng Mamak</div>
-                                    <p>2 &times; 250g jars</p>
-                                    <p class="product-meal-content">Two pastes, two dishes. Roughly ten servings out of each jar.</p>
-                                </div>
-                                <div class="button product-button">Order set</div></a
-                            >
-                        </div>
-                        <div class="w-dyn-item" role="listitem">
-                            <a
-                                class="product-meal w-inline-block"
-                                data-w-id="81fb2937-f12c-b8c8-eb26-e23ebe1c2c86"
-                                href="/home-shop.html"
-                                ><div class="product-meal-image-wrap">
-                                    <img
-                                        alt=""
-                                        class="product-meal-image"
-                                        data-wf-sku-bindings="%5B%7B%22from%22%3A%22f_main_image_4dr%22%2C%22to%22%3A%22src%22%7D%5D"
-                                        loading="lazy"
-                                        src="asset/COMBO%202%20SAMBAL%20PETAI%20BILIS%2060G%20TANGAN%20-%20CHATGPT%201.jpg"
-                                        style="
-                                            -webkit-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0)
-                                                rotateY(0) rotateZ(0) skew(0, 0);
-                                            -moz-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            -ms-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                        "
-                                    />
-                                </div>
-                                <div class="product-meal-detail">
-                                    <div class="product-meal-title">Combo Sambal Petai Bilis + Talang Masin</div>
-                                    <p>2 &times; 60g pouches</p>
-                                    <p class="product-meal-content">Both sambal, ready to eat straight from the pouch. No cooking needed.</p>
-                                </div>
-                                <div class="button product-button">Order set</div></a
-                            >
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <div class="product-section section-spacing-bottom" id="combo-packs">
+ <div class="container w-container">
+   <div class="section-title text-center"><p class="catalog-eyebrow">MORE TO SHARE</p><h2>Combo &amp; value packs</h2>
+   <p class="catalog-intro">Discover convenient multi-packs and mixed selections featuring M’DEE favourites.</p></div>
+   <div class="w-dyn-list"><div class="grid-meal w-dyn-items" role="list">
+<div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Pes Char Koay Teow — 2 × 1 kg bottles" class="product-meal-image" loading="lazy" src="asset/products/combo-pes-ckt-1kg-2botol.webp" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Pes Char Koay Teow</h3>
+    <p class="catalog-variant">2 × 1 kg bottles</p><p class="catalog-description">A convenient two-bottle pack for regular Char Koay Teow cooking.</p></div>
+   <p class="catalog-link-note">Shopee opens the single 1 kg bottle; select quantity 2 for two bottles.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;DEE-Perencah-Char-Koay-Teow-1.0-KG-BOTTLE-i.1351905349.42709287250?extraParams=%7B%22display_model_id%22%3A275777646737%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820ld-mj9yvyyxrk76e2" target="_blank" rel="noopener noreferrer" data-link-match="related" title="Shopee opens the single 1 kg bottle; select quantity 2 for two bottles.">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aash3qrf-CZSvQ/" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 2 × 1 kg bottles; please select the matching variant">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Pes Char Koay Teow — 2 × 250 g jars" class="product-meal-image" loading="lazy" src="asset/products/combo-pes-ckt-250g-2botol.webp" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Pes Char Koay Teow</h3>
+    <p class="catalog-variant">2 × 250 g jars</p><p class="catalog-description">Two jars of our signature Penang Char Koay Teow paste.</p></div>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Combo-2-Bottles-Char-Kuey-Teow-Mee-Goreng-Mamak-Paste-250g-i.1351905349.24840445000?extraParams=%7B%22display_model_id%22%3A247462881587%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820lb-msanif4yj66g27" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 2 × 250 g jars; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://vt.tiktok.com/ZS9S5aash3qrf-CZSvQ/" target="_blank" rel="noopener noreferrer" title="Pes Char Koay Teow — 2 × 250 g jars; please select the matching variant">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Pes Mi Goreng Mamak — 2 × 1 kg bottles" class="product-meal-image" loading="lazy" src="asset/products/combo-pes-mgm-1kg-2botol-tiktok.webp" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Pes Mi Goreng Mamak</h3>
+    <p class="catalog-variant">2 × 1 kg bottles</p><p class="catalog-description">A two-bottle pack of Mi Goreng Mamak cooking paste.</p></div>
+   <p class="catalog-link-note">Shopee opens a related 250 g paste pack, not the 1 kg pack. TikTok: select the matching MGM + MGM pack size.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Combo-2-Bottles-Char-Kuey-Teow-Mee-Goreng-Mamak-Paste-250g-i.1351905349.24840445000?extraParams=%7B%22display_model_id%22%3A247462881587%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820lb-msanif4yj66g27" target="_blank" rel="noopener noreferrer" data-link-match="related" title="Shopee opens a related 250 g paste pack, not the 1 kg pack.">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/1729596224558696459" target="_blank" rel="noopener noreferrer" data-link-match="parent_variant" title="TikTok: select the matching MGM + MGM pack size.">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Pes Mi Goreng Mamak — 2 × 250 g jars" class="product-meal-image" loading="lazy" src="asset/products/combo-pes-mgm-250g-2botol-tiktok.webp" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Pes Mi Goreng Mamak</h3>
+    <p class="catalog-variant">2 × 250 g jars</p><p class="catalog-description">Two jars for Mamak noodle favourites.</p></div>
+   <p class="catalog-link-note">Shopee: select the MGM + MGM 250 g variant. TikTok: select the matching MGM + MGM pack size.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Combo-2-Bottles-Char-Kuey-Teow-Mee-Goreng-Mamak-Paste-250g-i.1351905349.24840445000?extraParams=%7B%22display_model_id%22%3A247462881587%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820lb-msanif4yj66g27" target="_blank" rel="noopener noreferrer" data-link-match="parent_variant" title="Shopee: select the MGM + MGM 250 g variant.">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/1729596224558696459" target="_blank" rel="noopener noreferrer" data-link-match="parent_variant" title="TikTok: select the matching MGM + MGM pack size.">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Sos Char Kuey Teow — 2 × 350 g bottles" class="product-meal-image" loading="lazy" src="asset/products/combo-sos-ckt-350g-2botol.webp" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Sos Char Kuey Teow</h3>
+    <p class="catalog-variant">2 × 350 g bottles</p><p class="catalog-description">Twin pack of Char Kuey Teow cooking sauce.</p></div>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Combo-2-BOTTLES-Char-Koay-Kuey-Teow-Sauce-350g-Mi-Goreng-Mamak-Sauce-350g-i.1351905349.26623454724?extraParams=%7B%22display_model_id%22%3A185720673328%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasm-mdmxeokansn372" target="_blank" rel="noopener noreferrer" title="Sos Char Kuey Teow — 2 × 350 g bottles; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/combo-2-botol-saus-char-koay-teow-350g-halal-mudah-digunakan/1729596226158757899" target="_blank" rel="noopener noreferrer" title="Sos Char Kuey Teow — 2 × 350 g bottles; please select the matching variant">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Sos Mi Goreng Mamak — 2 × 350 g bottles" class="product-meal-image" loading="lazy" src="asset/products/combo-sos-mgm-350g-2botol.webp" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Sos Mi Goreng Mamak</h3>
+    <p class="catalog-variant">2 × 350 g bottles</p><p class="catalog-description">Twin pack of Mi Goreng Mamak cooking sauce.</p></div>
+   <p class="catalog-link-note">TikTok opens a related mixed sauce pack; check flavours and quantity.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Combo-2-BOTTLES-Char-Koay-Kuey-Teow-Sauce-350g-Mi-Goreng-Mamak-Sauce-350g-i.1351905349.26623454724?extraParams=%7B%22display_model_id%22%3A185720673328%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7rasm-mdmxeokansn372" target="_blank" rel="noopener noreferrer" title="Sos Mi Goreng Mamak — 2 × 350 g bottles; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/sos-char-koay-kuey-teow-dan-mi-goreng-mamak-halal-sedap-ekonomikal/1729595920791013387" target="_blank" rel="noopener noreferrer" data-link-match="related" title="TikTok opens a related mixed sauce pack; check flavours and quantity.">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Combo Pes Char Koay Teow + Mi Goreng Mamak — 2 × 250 g jars" class="product-meal-image" loading="lazy" src="asset/products/combo-ckt-mgm-250g-tiktok.jpg" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Combo Pes Char Koay Teow + Mi Goreng Mamak</h3>
+    <p class="catalog-variant">2 × 250 g jars</p><p class="catalog-description">Try two Penang favourites in one mixed set.</p></div>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/Combo-2-Bottles-Char-Kuey-Teow-Mee-Goreng-Mamak-Paste-250g-i.1351905349.24840445000?extraParams=%7B%22display_model_id%22%3A247462881587%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-820lb-msanif4yj66g27" target="_blank" rel="noopener noreferrer" title="Combo Pes Char Koay Teow + Mi Goreng Mamak — 2 × 250 g jars; please select the matching variant">Shopee</a><a class="buy-btn buy-tiktok" href="https://shop.tiktok.com/my/pdp/perencah-char-kuey-teow-mi-goreng-mamak-250g-rasa-sedap-mudah-digunakan-simpan-dalam-peti-sejuk/1729596224558696459" target="_blank" rel="noopener noreferrer" title="Combo Pes Char Koay Teow + Mi Goreng Mamak — 2 × 250 g jars; please select the matching variant">TikTok</a></div>
+  </article>
+ </div><div class="w-dyn-item" role="listitem">
+  <article class="product-meal catalog-combo-card">
+   <div class="product-meal-image-wrap"><img alt="M’DEE Sambal Petai Bilis + Talang Masin — 2 × 60 g pouches" class="product-meal-image" loading="lazy" src="asset/COMBO%20POUCH%20SAMBAL%20PETAI%20TALANG%2060G%20TANGAN%20ORI%20-%20OREN%20BG.jpg" /></div>
+   <div class="product-meal-detail"><span class="catalog-combo-tag">Value pack</span><h3 class="product-meal-title">Sambal Petai Bilis + Talang Masin</h3>
+    <p class="catalog-variant">2 × 60 g pouches</p><p class="catalog-description">An easy introduction to two ready-to-eat sambal favourites.</p></div>
+   <p class="catalog-link-note">TikTok: the matching product link is not yet verified; this purchase button is temporarily unavailable.</p>
+   <div class="buy-row"><a class="buy-btn buy-shopee" href="https://shopee.com.my/M&#x27;deelicious-Combo-Sambal-Pedas-Talang-Masin-Petai-Bilis-60g-Makanan-Pedas-Food-sambal-petai-i.1351905349.29973443838?extraParams=%7B%22display_model_id%22%3A227271008433%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=my-11134207-7ras8-mdmxgwvh4wg8e3" target="_blank" rel="noopener noreferrer" title="Sambal Petai Bilis + Talang Masin — 2 × 60 g pouches; please select the matching variant">Shopee</a><span class="buy-btn buy-tiktok" role="link" aria-disabled="true" title="Correct product link not yet verified">TikTok — checking link</span></div>
+  </article>
+ </div></div></div>
+ </div></div>
         <div class="story-section section-spacing-bottom" id="hawker-story" data-w-id="3ffbd122-3557-c53b-3b70-909925b72987">
             <div class="container w-container">
                 <div class="w-layout-grid grid-story">
                     <div class="story-content" id="w-node-b8c5f1b3-35bb-efba-689b-77a9308b6799-0abdf9f5">
                         <div class="section-title">
-                            <h2>Hawker taste, home kitchen</h2>
+                            <h2>Authentic Penang Flavours, Made Easy at Home</h2>
                             <p>
-                                Every M’Dee bottle rests on one recipe that Mohd Rosidi spent years balancing
-                                before he sold a single jar. You are not buying a shortcut. You are buying the part
-                                that takes longest to get right.
+                                Bring the irresistible taste of Penang's famous hawker dishes into your own kitchen. With M'DEE's signature sauces and cooking pastes, preparing delicious Char Koay Teow and Mi Goreng Mamak has never been easier. Enjoy authentic Penang flavours, anytime, anywhere.
                             </p>
                         </div>
                         <ol class="story-list w-list-unstyled" role="list">
@@ -2040,7 +2064,6 @@
                             <li class="about-list-item">~ Halal certified by JAKIM</li>
                             <li class="about-list-item">~ MeSTI certified by the Ministry of Health</li>
                             <li class="about-list-item">~ Made in Tasek Gelugor, Pulau Pinang</li>
-                            <li class="about-list-item">~ No extra seasoning needed</li>
                         </ol>
                         <a class="button w-button" href="/our-story.html">View our story</a>
                     </div>
@@ -2049,13 +2072,13 @@
                             <div class="story-image-left" id="w-node-da5525ab-ddb2-d535-f358-271413ce30c5-0abdf9f5">
                                 <div class="stroy-image-wrap">
                                     <img
-                                        alt="Styled stir-fried noodles with red chillies on a matte black plate"
+                                        alt="Penang Char Koay Teow with prawns, bean sprouts and chives on a dark plate"
                                         class="story-image-1"
                                         loading="lazy"
                                         decoding="async"
-                                        width="1200"
-                                        height="1800"
-                                        src="asset/story/studio-noodles.jpg"
+                                        width="671"
+                                        height="427"
+                                        src="asset/story/mdee_hawker_01_char_koay_teow.webp"
                                     /><img
                                         alt=""
                                         class="shape-9"
@@ -2074,34 +2097,25 @@
                                     />
                                 </div>
                                 <img
-                                    alt="Red chillies, garlic and chilli flakes arranged on a dark studio backdrop"
+                                    alt="Red chillies, shallots, garlic and a bowl of dark cooking sauce"
                                     class="story-image-2"
                                     loading="lazy"
                                     decoding="async"
-                                    width="1200"
-                                    height="1800"
-                                    src="asset/story/studio-chillies.jpg"
+                                    width="673"
+                                    height="429"
+                                    src="asset/story/mdee_hawker_03_bahan_ramuan.webp"
                                 />
                             </div>
                             <div class="story-image-right" id="w-node-_75a22a9a-351f-b6c9-f812-ecc78384dd78-0abdf9f5">
                                 <img
-                                    alt="Fried rice topped with a sunny-side-up egg in a ceramic bowl"
+                                    alt="Malaysian Mi Goreng Mamak topped with a fried egg and fresh cucumber"
                                     class="story-image-3"
                                     loading="lazy"
                                     decoding="async"
-                                    width="1200"
-                                    height="1680"
-                                    src="asset/story/studio-fried-rice.jpg"
+                                    width="349"
+                                    height="331"
+                                    src="asset/story/mdee_hawker_02_mi_goreng_mamak.webp"
                                 />
-                                <div class="no-badge no-badge-about">
-                                    <img
-                                        alt=""
-                                        class="no-badge-round-text"
-                                        loading="lazy"
-                                        src="https://cdn.prod.website-files.com/62b03a7e084ea567885272c1/62b06a613263c79965a12b85_hero-badge.png"
-                                    />
-                                    <div class="no-badge-text">No</div>
-                                </div>
                             </div>
                         </div>
                         <details class="story-photo-credits">
@@ -2219,8 +2233,7 @@
                 <div class="section-title text-center"><h2>Meet the founder</h2></div>
                 <div class="w-dyn-list">
                     <div class="grid-team-page w-dyn-items" role="list">
-<!-- PLACEHOLDER PHOTO: still a stock image from the template.
-                             Replace src with a real photo of Mohd Rosidi before publishing. -->
+<!-- User-approved founder portrait reused from the Our Story project. -->
                                                 <div class="w-dyn-item" role="listitem">
                             <a
                                 class="team-item w-inline-block"
@@ -2228,10 +2241,10 @@
                                 href="/our-story.html"
                                 ><div class="team-image-wrap">
                                     <img
-                                        alt="Mohd Rosidi Abdul Rashid, founder of M’Dee"
+                                        alt="Tuan Haji Mohd Rosidi Abdul Rashid, founder of M’Dee"
                                         class="team-image round"
                                         loading="eager"
-                                        src="https://cdn.prod.website-files.com/62b14afe3c1bf49d35ec8beb/62ba84dc2013a707ddaeedcd_team-6.jpg"
+                                        src="asset/products/founder-mohd-rosidi.webp"
                                         style="
                                             -webkit-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0)
                                                 rotateY(0) rotateZ(0) skew(0, 0);
@@ -2244,8 +2257,8 @@
                                         "
                                     />
                                 </div>
-                                <h6 class="team-title">Mohd Rosidi Abdul Rashid</h6>
-                                <p>Founder, MDEE Enterprise</p></a
+                                <h6 class="team-title">Tuan Haji Mohd Rosidi Abdul Rashid</h6>
+                                <p>Founder, M’DEE · MDEE PRIMA SDN. BHD.</p></a
                             >
                         </div>
 
@@ -2266,15 +2279,15 @@
                                     src="asset/logo-web.png"
                             /></a>
                             <div class="footer-app">
-                                <p class="footer-app-title">Find us on Shopee, Lazada, TikTok Shop and at Mydin, Sunshine and Agrobazaar.</p>
+                                <p class="footer-app-title">Discover M’DEE favourites on Shopee and TikTok Shop.</p>
                             </div>
                         </div>
                         <div class="footer-links">
                             <div class="footer-links-block" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a269-8591a259">
                                 <a class="footer-link" href="/">Home</a
-                                ><a aria-current="page" class="footer-link w--current" href="/home-shop.html">Home Shop</a
-                                ><a class="footer-link" href="/home-shop.html">Products (CMS)</a
-                                ><a class="footer-link" href="/home-shop.html">Shop (Ecom)</a
+                                ><a aria-current="page" class="footer-link w--current" href="/home-shop.html">Products</a
+                                ><a class="footer-link" href="/home-shop.html">Our Products</a
+                                ><a class="footer-link" href="#combo-packs">Value Packs</a
                                 ><a class="footer-link" href="/recipes.html">Recipes</a>
                             </div>
                             <div class="footer-links-block" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a272-8591a259">
@@ -2287,19 +2300,18 @@
                         </div>
                     </div>
                     <div class="footer-contact" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a27b-8591a259">
-                        <!-- TO VERIFY: phone and address below are from a 2017 listing for MDEE Enterprise -->
+                        <!-- Official contact details, verified December 2026 -->
                         <div>Call or WhatsApp:</div>
-                        <h4>016-4432630</h4>
-                        <p>MDEE Enterprise</p>
+                        <h4>011-5697 6811</h4>
+                        <p>MDEE PRIMA SDN. BHD.</p>
                         <p class="footer-address">
-                            No. 28, Blok C, Kompleks Perda Food Park,<br />Taman Industri Asas Tani, Kubang
-                            Menerong,<br />13300 Tasek Gelugor, Pulau Pinang
+                            No. 19, Blok B, Kompleks PERDA Food Park,<br />Kubang Menerong,<br />13300 Tasik Gelugor, Pulau Pinang, Malaysia
                         </p>
                     </div>
                 </div>
                 <div class="w-layout-grid grid-footer-copyright">
                     <div class="footer-copyright-center">
-                        &copy; 2026 MDEE Enterprise. All rights reserved.
+                        &copy; 2026 MDEE PRIMA SDN. BHD. All rights reserved.
                     </div>
                 </div>
             </div>
@@ -2320,18 +2332,18 @@
                 />
             </div>
         </section>
-        <!-- TO VERIFY: WhatsApp number 016-4432630 (wa.me/60164432630) -->
+        <!-- Admin WhatsApp: 011-5697 6811 -->
         <a
-            aria-label="Chat with M’Dee on WhatsApp"
+            aria-label="Contact M’Dee"
             class="wa-float"
-            href="https://wa.me/60164432630"
+            href="contact.html"
             rel="noopener"
             target="_blank"
         >
             <svg aria-hidden="true" fill="currentColor" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
                 <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 110.9L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
             </svg>
-            <span class="wa-label">WhatsApp us</span>
+            <span class="wa-label">Contact us</span>
         </a>
         <script
             crossorigin="anonymous"
@@ -2357,5 +2369,27 @@
             src="https://cdn.prod.website-files.com/62b03a7e084ea567885272c1/js/webflow.5d54e8ea.2772f3f5d8153ad7.js"
             type="text/javascript"
         ></script>
+
+<script>
+// Lightweight, dependency-free category filtering; no product or pricing data stored remotely.
+(function(){
+  var buttons=document.querySelectorAll('#range .catalog-filter[data-filter]');
+  var cards=document.querySelectorAll('#range .catalog-item');
+  var count=document.getElementById('catalog-results');
+  buttons.forEach(function(button){
+    button.addEventListener('click',function(){
+      var filter=button.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=filter==='all'||card.getAttribute('data-category')===filter;
+        card.hidden=!match;
+        if(match) shown++;
+      });
+      buttons.forEach(function(other){var active=other===button;other.classList.toggle('is-active',active);other.setAttribute('aria-pressed',String(active));});
+      if(count) count.textContent=shown+' '+(shown===1?'product':'products');
+    });
+  });
+})();
+</script>
     </body>
 </html>
