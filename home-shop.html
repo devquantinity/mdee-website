@@ -602,34 +602,20 @@
             .buy-tiktok {
                 border-color: rgba(74, 16, 20, 0.4);
             }
-            /* Styled food photography frames a quiet, readable centre. */
+            /* Approved Penang food artwork; headings and CTA remain real HTML. */
             .hero-bg-section {
                 position: relative;
                 isolation: isolate;
                 overflow: hidden;
-                background: #191817;
+                background-color: #191817;
+                background-image: url("asset/story/a_high_detail_appetizing_food_photography_layout.png");
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
             }
             .hero-bg-section::before,
             .hero-bg-section::after {
-                content: "";
-                position: absolute;
-                z-index: -1;
-                top: 0;
-                bottom: 0;
-                width: 44%;
-                background-repeat: no-repeat;
-                background-size: cover;
-                pointer-events: none;
-            }
-            .hero-bg-section::before {
-                left: 0;
-                background-image: linear-gradient(90deg, rgba(25, 24, 23, 0.05), rgba(25, 24, 23, 0.15) 38%, #191817 100%), url("asset/story/studio-noodles.jpg");
-                background-position: center, center 66%;
-            }
-            .hero-bg-section::after {
-                right: 0;
-                background-image: linear-gradient(90deg, #191817, rgba(25, 24, 23, 0.22) 62%, rgba(25, 24, 23, 0.12)), url("asset/story/studio-fried-rice.jpg");
-                background-position: center, center 72%;
+                content: none;
             }
             .hero-bg-section .hero-bg-title {
                 color: #fff5e6;
@@ -643,8 +629,6 @@
                 background: #ead8bd;
                 border-color: #ead8bd;
             }
-            /* Page hero on smaller screens: the template left a big empty
-               band above the headline */
             @media screen and (max-width: 991px) {
                 .hero-bg-section {
                     padding-top: 56px;
@@ -654,18 +638,9 @@
             @media screen and (max-width: 767px) {
                 .hero-bg-section {
                     padding-top: 38px;
-                    padding-bottom: 44px;
-                }
-                .hero-bg-section::before,
-                .hero-bg-section::after {
-                    width: 58%;
-                    opacity: 0.55;
-                }
-                .hero-bg-section::before {
-                    left: -8%;
-                }
-                .hero-bg-section::after {
-                    right: -8%;
+                    padding-bottom: calc(50vw + 28px);
+                    background-size: 100% auto;
+                    background-position: center bottom;
                 }
                 .button.hero-button {
                     margin-top: 28px;
@@ -912,17 +887,20 @@
                 object-fit: cover;
             }
             #hawker-story .story-image-1 {
-                aspect-ratio: 9 / 10;
-                object-position: center 72%;
+                aspect-ratio: 4 / 3;
+                object-position: center 60%;
             }
             #hawker-story .story-image-2 {
                 width: calc(100% - 30px);
-                aspect-ratio: 8 / 7;
-                object-position: center 68%;
+                aspect-ratio: 3 / 2;
+                object-position: center;
             }
             #hawker-story .story-image-3 {
-                aspect-ratio: 4 / 5;
-                object-position: center 78%;
+                aspect-ratio: 1 / 1;
+                object-position: center 60%;
+            }
+            #hawker-story .section-title h2 {
+                text-wrap: balance;
             }
             .story-photo-credits {
                 margin-top: 18px;
@@ -1646,17 +1624,9 @@
                         <img
                             alt=""
                             loading="lazy"
-                            src="asset/icons/no-seasoning.png"
-                        />
-                        <h6 class="marquee-title">No extra <br />seasoning</h6>
-                    </div>
-                    <div class="marquee-item">
-                        <img
-                            alt=""
-                            loading="lazy"
                             src="asset/icons/clock.png"
                         />
-                        <h6 class="marquee-title">Ready in <br />10 minutes</h6>
+                        <h6 class="marquee-title">Quick, easy<br />&amp; delicious</h6>
                     </div>
                     <div class="marquee-item">
                         <img
@@ -1736,17 +1706,9 @@
                         <img
                             alt=""
                             loading="lazy"
-                            src="asset/icons/no-seasoning.png"
-                        />
-                        <h6 class="marquee-title">No extra <br />seasoning</h6>
-                    </div>
-                    <div class="marquee-item">
-                        <img
-                            alt=""
-                            loading="lazy"
                             src="asset/icons/clock.png"
                         />
-                        <h6 class="marquee-title">Ready in <br />10 minutes</h6>
+                        <h6 class="marquee-title">Quick, easy<br />&amp; delicious</h6>
                     </div>
                     <div class="marquee-item">
                         <img
@@ -2092,11 +2054,9 @@
                 <div class="w-layout-grid grid-story">
                     <div class="story-content" id="w-node-b8c5f1b3-35bb-efba-689b-77a9308b6799-0abdf9f5">
                         <div class="section-title">
-                            <h2>Hawker taste, home kitchen</h2>
+                            <h2>Authentic Penang Flavours, Made Easy at Home</h2>
                             <p>
-                                Every M’Dee bottle rests on one recipe that Mohd Rosidi spent years balancing
-                                before he sold a single jar. You are not buying a shortcut. You are buying the part
-                                that takes longest to get right.
+                                Bring the irresistible taste of Penang's famous hawker dishes into your own kitchen. With M'DEE's signature sauces and cooking pastes, preparing delicious Char Koay Teow and Mi Goreng Mamak has never been easier. Enjoy authentic Penang flavours, anytime, anywhere.
                             </p>
                         </div>
                         <ol class="story-list w-list-unstyled" role="list">
@@ -2112,13 +2072,13 @@
                             <div class="story-image-left" id="w-node-da5525ab-ddb2-d535-f358-271413ce30c5-0abdf9f5">
                                 <div class="stroy-image-wrap">
                                     <img
-                                        alt="Styled stir-fried noodles with red chillies on a matte black plate"
+                                        alt="Penang Char Koay Teow with prawns, bean sprouts and chives on a dark plate"
                                         class="story-image-1"
                                         loading="lazy"
                                         decoding="async"
-                                        width="1200"
-                                        height="1800"
-                                        src="asset/story/studio-noodles.jpg"
+                                        width="671"
+                                        height="427"
+                                        src="asset/story/mdee_hawker_01_char_koay_teow.webp"
                                     /><img
                                         alt=""
                                         class="shape-9"
@@ -2137,24 +2097,24 @@
                                     />
                                 </div>
                                 <img
-                                    alt="Red chillies, garlic and chilli flakes arranged on a dark studio backdrop"
+                                    alt="Red chillies, shallots, garlic and a bowl of dark cooking sauce"
                                     class="story-image-2"
                                     loading="lazy"
                                     decoding="async"
-                                    width="1200"
-                                    height="1800"
-                                    src="asset/story/studio-chillies.jpg"
+                                    width="673"
+                                    height="429"
+                                    src="asset/story/mdee_hawker_03_bahan_ramuan.webp"
                                 />
                             </div>
                             <div class="story-image-right" id="w-node-_75a22a9a-351f-b6c9-f812-ecc78384dd78-0abdf9f5">
                                 <img
-                                    alt="Fried rice topped with a sunny-side-up egg in a ceramic bowl"
+                                    alt="Malaysian Mi Goreng Mamak topped with a fried egg and fresh cucumber"
                                     class="story-image-3"
                                     loading="lazy"
                                     decoding="async"
-                                    width="1200"
-                                    height="1680"
-                                    src="asset/story/studio-fried-rice.jpg"
+                                    width="349"
+                                    height="331"
+                                    src="asset/story/mdee_hawker_02_mi_goreng_mamak.webp"
                                 />
                             </div>
                         </div>
