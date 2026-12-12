@@ -10,12 +10,12 @@
         <link crossorigin="anonymous" href="https://cdn.prod.website-files.com" rel="preconnect" />
         <title>M&#8217;Dee — Penang Char Koay Teow Sauce, Pastes &amp; Sambal</title>
         <meta
-            content="M'Dee makes ready-to-use Penang char koay teow sauce, cooking pastes and sambal. Halal-certified, made in Tasek Gelugor, Pulau Pinang since 2006."
+            content="M'Dee makes ready-to-use Penang char koay teow sauce, cooking pastes and sambal. Made in Tasik Gelugor, Pulau Pinang since 2006."
             name="description"
         />
         <meta content="M’Dee — Rahsia rasa ori Penang" property="og:title" />
         <meta
-            content="M'Dee makes ready-to-use Penang char koay teow sauce, cooking pastes and sambal. Halal-certified, made in Tasek Gelugor, Pulau Pinang since 2006."
+            content="M'Dee makes ready-to-use Penang char koay teow sauce, cooking pastes and sambal. Made in Tasik Gelugor, Pulau Pinang since 2006."
             property="og:description"
         />
         <meta content=" v/" property="og:url" />
@@ -26,7 +26,7 @@
         <meta content="M’Dee Sos Char Kuey Teow and Sos Mi Goreng Mamak bottles" property="og:image:alt" />
         <meta content="M’Dee — Rahsia rasa ori Penang" name="twitter:title" />
         <meta
-            content="M'Dee makes ready-to-use Penang char koay teow sauce, cooking pastes and sambal. Halal-certified, made in Tasek Gelugor, Pulau Pinang since 2006."
+            content="M'Dee makes ready-to-use Penang char koay teow sauce, cooking pastes and sambal. Made in Tasik Gelugor, Pulau Pinang since 2006."
             name="twitter:description"
         />
         <meta content="https://www.mdeelicious.com/asset/og-image.jpg" name="twitter:image" />
@@ -862,7 +862,7 @@
                 height: 0 !important;
                 overflow: hidden !important;
             }
-            /* Founder block (replaces the recipe grid on the home page) */
+            /* Brand commitment: retain the existing quote layout. */
             .grid-founder {
                 display: grid;
                 grid-template-columns: 1fr 1.1fr;
@@ -980,7 +980,7 @@
                 }
             }
             /* The two-tone icon set is already in brand colour: keep the ink
-               filter off it. Certification marks stay untouched. */
+               filter off it. */
             img[src*="icons/color"] {
                 filter: none !important;
             }
@@ -1056,6 +1056,30 @@
                     justify-content: center;
                 }
             }
+            /* Home-only production illustrations and long commitment statistics. */
+            #home-hero svg.hero-icon { color: var(--dark-green); filter: none; }
+            #home-hero .hero-icon-item { min-width: 0; }
+            #home-operations .story-team { align-items: center; }
+            .home-production-images { margin: 0; min-width: 0; }
+            .home-production-images img { display: block; height: auto; border-radius: 10px; }
+            .home-production-main { width: 90%; }
+            .home-production-support { position: relative; width: 54%; margin: -24% 0 0 auto; border: 6px solid #fff; }
+            .home-production-images figcaption { margin-top: 12px; font-size: 12px; line-height: 1.5; opacity: .65; }
+            #home-promo .action-box-image { display: block; width: 100%; height: auto; object-fit: contain; object-position: center; }
+            #home-commitment .grid-founder > * { min-width: 0; }
+            #home-commitment .founder-meta { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 18px; }
+            #home-commitment .founder-meta-item { min-width: 0; }
+            #home-commitment .founder-meta-value { overflow-wrap: anywhere; }
+            #home-footer .footer-contact { min-width: 0; }
+            #home-footer .footer-contact a { color: inherit; overflow-wrap: anywhere; }
+            #home-footer .footer-contact h4 { font-size: clamp(20px, 2.3vw, 30px); }
+            @media screen and (max-width: 767px) {
+                #home-operations .story-team { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+                .home-production-main { width: 100%; }
+                .home-production-support { width: 70%; margin-top: 16px; border: 0; }
+                #home-commitment .founder-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+                #home-commitment .founder-meta-item:last-child { grid-column: 1 / -1; }
+            }
         </style>
     </head>
     <body>
@@ -1090,9 +1114,9 @@
                     /></a>
                     <div class="nav-button-wrap" id="w-node-_7e1b0c2e-5e38-0a09-6d7a-0a8659b16667-59b16659">
                         <a
-                            aria-label="WhatsApp M’Dee on 016-4432630"
+                            aria-label="WhatsApp M’Dee on +60 11-5697 6811"
                             class="nav-wa"
-                            href="https://wa.me/60164432630"
+                            href="https://wa.me/601156976811"
                             rel="noopener"
                             target="_blank"
                             ><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -1103,7 +1127,7 @@
                                     d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.28-1.38a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23a8.23 8.23 0 0 1 8.23 8.24c0 4.54-3.69 8.22-8.23 8.22z"
                                 />
                             </svg>
-                            <span>016-4432630</span></a
+                            <span>+60 11-5697 6811</span></a
                         >
                         <a class="button-dark w-button" href="/home-shop.html">Shop products</a>
                         <div class="nav-social">
@@ -1549,7 +1573,7 @@
                 </div>
             </div>
         </div>
-        <div class="hero-section" data-w-id="07ca11fd-2124-0b35-3853-c210a532c1cc">
+        <div class="hero-section" id="home-hero" data-w-id="07ca11fd-2124-0b35-3853-c210a532c1cc">
             <div class="container w-container">
                 <div class="w-layout-grid grid-hero">
                     <div class="hero-content" id="w-node-_8c13dca5-ba68-7a67-2afd-9fe186937a20-3d5272c2">
@@ -1565,36 +1589,17 @@
                                 <div class="hero-icon-title">Penang recipe<br />since 2006</div>
                             </div>
                             <div class="hero-icon-item">
-                                <img
-                                    alt=""
-                                    class="hero-icon"
-                                    loading="lazy"
-                                    src="asset/icons/color/no-seasoning.png"
-                                />
-                                <div class="hero-icon-title">No extra<br />seasoning</div>
+                                <svg aria-hidden="true" class="hero-icon" fill="none" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22h34l4 32H11l4-32Z" fill="#f9f2e6"/><path d="M24 25V17a8 8 0 0 1 16 0v8"/><path d="m25 39 5 5 10-11"/></g></svg>
+                                <div class="hero-icon-title">300K+<br />Products Sold Online</div>
                             </div>
                             <div class="hero-icon-item">
-                                <img
-                                    alt=""
-                                    class="hero-icon"
-                                    loading="lazy"
-                                    src="asset/icons/halal.png"
-                                />
-                                <div class="hero-icon-title">Halal &amp; MeSTI<br />certified</div>
+                                <svg aria-hidden="true" class="hero-icon" fill="none" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M49 26c0 13-17 29-17 29S15 39 15 26a17 17 0 1 1 34 0Z" fill="#f9f2e6"/><circle cx="32" cy="26" r="6"/></g></svg>
+                                <div class="hero-icon-title">Made in<br />Penang</div>
                             </div>
                         </div>
                         <a class="button w-button" href="/home-shop.html">See our products</a>
                     </div>
                     <div class="hero-image-wrap" id="w-node-_3bff5b4b-eaa4-7083-9d22-522f683e7a0a-3d5272c2">
-                        <div class="no-badge">
-                            <img
-                                alt=""
-                                class="no-badge-round-text"
-                                loading="lazy"
-                                src="https://cdn.prod.website-files.com/62b03a7e084ea567885272c1/62b06a613263c79965a12b85_hero-badge.png"
-                            />
-                            <div class="no-badge-text">No</div>
-                        </div>
                         <img
                             alt="Char koay teow Penang bergaya di atas pinggan"
                             class="hero-image"
@@ -1794,67 +1799,30 @@
                 </div>
             </div>
         </div>
-        <div class="story-section section-spacing-bottom" data-w-id="b0db5a83-6323-26e7-b500-fb61e1a007af">
+        <section class="story-section section-spacing-bottom" id="home-operations" aria-labelledby="home-operations-title">
             <div class="container w-container">
                 <div class="w-layout-grid story-team">
-                    <div class="story-image-wrap" id="w-node-a87a85f6-8db7-1118-885b-6840b9ed98b6-3d5272c2">
-                        <img
-                            alt="Chef kami dengan Sos Char Kuey Teow M’Dee"
-                            class="story-image"
-                            loading="eager"
-                            src="asset/2%20SOS%20CKT%201.5KG_%20CHEF%20MELAYU.png"
-                        />
-                        <div class="decoration shape-5">
-                            <img
-                                alt=""
-                                class="shape-5"
-                                loading="lazy"
-                                src="asset/icons/chilli.png"
-                                style="
-                                    -webkit-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                        rotateZ(359deg) skew(0, 0);
-                                    -moz-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                        rotateZ(359deg) skew(0, 0);
-                                    -ms-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                        rotateZ(359deg) skew(0, 0);
-                                    transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                        rotateZ(359deg) skew(0, 0);
-                                "
-                            />
-                        </div>
-                        <div class="year-badge">
-                            <img
-                                alt=""
-                                class="year-badge-round-text"
-                                loading="lazy"
-                                src="https://cdn.prod.website-files.com/62b03a7e084ea567885272c1/62bd98c713943960d0e0d622_hero-badge-2.png"
-                            />
-                            <div class="year-badge-wrap">
-                                <p>Over</p>
-                                <h3 class="year-badge-title">20</h3>
-                                <p>Years</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="story-content" id="w-node-_03948ac3-1d65-6496-f68f-57bea0fe78a2-3d5272c2">
-                        <h2 class="story-title">The Man Behind <br />the Sauce</h2>
-                        <p>
-                            M’Dee began in 2006. Mohd Rosidi Abdul Rashid was lecturing in computer science in Bukit
-                            Mertajam then, bottling his char koay teow paste five hundred at a time. He later left
-                            teaching to run it full time. Today the kitchen in Tasek Gelugor turns out thousands of
-                            bottles a month for kitchens all over Malaysia.
-                        </p>
+                    <figure class="home-production-images">
+                        <img class="home-production-main" src="asset/home/MDEE_HOME_01_COOKING_MIXER.webp" loading="lazy" alt="AI illustration of cooking M'DEE sauces and pastes in a production mixer" />
+                        <img class="home-production-support" src="asset/home/MDEE_HOME_02_FILLING_250G.webp" loading="lazy" alt="AI illustration of filling cooking paste into 250g jars" />
+                        <figcaption>AI illustrations of production processes.</figcaption>
+                    </figure>
+                    <div class="story-content">
+                        <h2 class="story-title" id="home-operations-title">The People Behind the Flavour</h2>
+                        <p>Great flavour begins with a dedicated team and a passion for quality. At our production facility in PERDA Food Park, Penang, the MDEE PRIMA team prepares, cooks and packs M'DEE sauces, cooking pastes and sambal with care and consistency.</p>
+                        <p>Every product reflects our commitment to making authentic Penang-style cooking easier and more convenient, bringing the flavours of Penang to home kitchens and food businesses across Malaysia.</p>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="action-box-section">
+        </section>
+        <!-- Promotional copy corrected after the owner rejected the previous product and sales claims. -->
+        <div class="action-box-section" id="home-promo">
             <div class="container w-container">
                 <div class="w-layout-grid grid-action-box">
                     <div class="action-box-content" id="w-node-ce28af36-d1ac-cc50-4d1c-4ea9c9947f30-3d5272c2">
-                        <h3 class="action-box-title">The secret to real Penang char koay teow, in one bottle.</h3>
+                        <h3 class="action-box-title">Authentic Penang Char Koay Teow, made easy.</h3>
                         <p class="action-box-dec">
-                            Our 1.5kg Sos Char Kuey Teow is the one the stalls reach for, with more than 20,000 bottles sold online. Add your own prawns, egg and kuey teow, and that’s it.
+                            Bring Penang flavours to your kitchen with M'DEE Char Koay Teow cooking paste. Explore our range and choose the pack that suits your cooking needs.
                         </p>
                         <a class="button w-button" href="/home-shop.html">See the range</a>
                     </div>
@@ -1865,61 +1833,53 @@
                         style="opacity: 0"
                     >
                         <img
-                            alt="Sos Char Kuey Teow 1.5kg"
+                            alt="M'DEE Char Koay Teow paste — 250g jar and 1kg bottle"
                             class="action-box-image"
                             loading="eager"
-                            src="asset/1%20BOTOL%20SOS%20CKT%201.5KG%20BG%20MERAH%20OREN.png"
+                            src="asset/home/MDEE_HOME_03_CKT_PASTE_250G_1KG.webp"
                         />
                     </div>
                 </div>
             </div>
         </div>
-        <div class="founder-section section-spacing">
+        <section class="founder-section section-spacing" id="home-commitment" aria-labelledby="home-commitment-title">
             <div class="container w-container">
-                <div class="section-title"><h2>Meet the founder</h2></div>
+                <div class="section-title"><h2 id="home-commitment-title">Our Commitment</h2></div>
                 <div class="grid-founder">
                     <figure class="founder-quote">
                         <blockquote>
-                            He kept adjusting one recipe until friends stopped asking for it and started asking him
-                            to bottle it. He made five hundred bottles. They sold.
+                            Great taste is built on teamwork, care and a shared passion for bringing authentic Penang flavours to every kitchen.
                         </blockquote>
                         <div class="founder-quote-rule"></div>
                         <figcaption>
-                            <div class="founder-quote-name">Mohd Rosidi Abdul Rashid</div>
-                            <div class="founder-quote-role">Founder, MDEE Enterprise</div>
+                            <div class="founder-quote-name">M'DEELICIOUS</div>
+                            <div class="founder-quote-role">A brand of MDEE PRIMA SDN. BHD.</div>
                         </figcaption>
                     </figure>
                     <div class="founder-body">
-                        <div class="founder-eyebrow">Since 2006</div>
-                        <p>
-                            M’Dee started as a hobby that got out of hand. Mohd Rosidi Abdul Rashid was teaching
-                            computer science in Bukit Mertajam and cooking at home in the evenings, adjusting one
-                            sauce until it tasted like the stall he grew up with.
-                        </p>
-                        <p>
-                            He took early retirement from teaching and moved production into Kompleks Perda Food Park
-                            in Tasek Gelugor. The recipe has not changed since, and he still signs off on every batch.
-                        </p>
+                        <div class="founder-eyebrow">OUR JOURNEY TODAY</div>
+                        <p>M'DEELICIOUS is the online brand of MDEE PRIMA SDN. BHD., a Penang-based manufacturer of sauces, cooking pastes and sambal. From our production facility at PERDA Food Park in Tasik Gelugor, we focus on convenient products that help customers enjoy familiar Penang flavours at home and in food businesses.</p>
+                        <p>With over 300,000 products sold through online platforms, our growth reflects the support and trust of customers across Malaysia. We continue to improve our products and processes while keeping the distinctive taste of Penang at the heart of what we do.</p>
                         <div class="founder-meta">
                             <div class="founder-meta-item">
-                                <div class="founder-meta-value">2006</div>
-                                <div class="founder-meta-label">Year he started</div>
+                                <div class="founder-meta-value">300K+</div>
+                                <div class="founder-meta-label">Products sold online</div>
                             </div>
                             <div class="founder-meta-item">
-                                <div class="founder-meta-value">Tasek Gelugor</div>
-                                <div class="founder-meta-label">Where we cook</div>
+                                <div class="founder-meta-value">Penang</div>
+                                <div class="founder-meta-label">Proudly made in</div>
                             </div>
                             <div class="founder-meta-item">
-                                <div class="founder-meta-value">One recipe</div>
-                                <div class="founder-meta-label">Unchanged since day one</div>
+                                <div class="founder-meta-value">Sauces · Pastes · Sambal</div>
+                                <div class="founder-meta-label">Our product range</div>
                             </div>
                         </div>
                         <a class="button w-button" href="/our-story.html">Read our story</a>
                     </div>
                 </div>
             </div>
-        </div>
-        <section class="footer section-spacing-top">
+        </section>
+        <section class="footer section-spacing-top" id="home-footer">
             <div class="container w-container">
                 <div class="footer-wrapper">
                     <div class="footer-item">
@@ -1932,40 +1892,34 @@
                                     src="asset/logo-web.png"
                             /></a>
                             <div class="footer-app">
-                                <p class="footer-app-title">Find us on Shopee, Lazada, TikTok Shop and at Mydin, Sunshine and Agrobazaar.</p>
+                                <p class="footer-app-title">Authentic Penang flavours made easy with M'DEE sauces, cooking pastes and sambal.</p>
                             </div>
                         </div>
-                        <div class="footer-links">
-                            <div class="footer-links-block" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a269-8591a259">
-                                <a aria-current="page" class="footer-link w--current" href="/">Home</a
-                                ><a class="footer-link" href="/home-shop.html">Home Shop</a
-                                ><a class="footer-link" href="/home-shop.html">Products (CMS)</a
-                                ><a class="footer-link" href="/home-shop.html">Shop (Ecom)</a
-                                ><a class="footer-link" href="/recipes.html">Recipes</a>
+                        <nav class="footer-links" aria-label="Footer navigation">
+                            <div class="footer-links-block">
+                                <a aria-current="page" class="footer-link w--current" href="/">Home</a>
+                                <a class="footer-link" href="/home-shop.html">Products</a>
+                                <a class="footer-link" href="/recipes.html">Recipes</a>
                             </div>
-                            <div class="footer-links-block" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a272-8591a259">
-                                <a class="footer-link" href="/our-story.html">Our Story</a
-                                                                ><a class="footer-link" href="/how-it-works.html">How To Cook</a
-                                ><a class="footer-link" href="/our-story.html">Our Founder</a
-                                ><a class="footer-link" href="/home-shop.html">Where To Buy</a
-                                ><a class="footer-link" href="/contact.html">Contact</a>
+                            <div class="footer-links-block">
+                                <a class="footer-link" href="/our-story.html">Our Story</a>
+                                <a class="footer-link" href="/contact.html">Contact</a>
+                                <a class="footer-link" href="/how-it-works.html">How to Cook</a>
                             </div>
-                        </div>
+                        </nav>
                     </div>
                     <div class="footer-contact" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a27b-8591a259">
-                        <!-- TO VERIFY: phone and address below are from a 2017 listing for MDEE Enterprise -->
-                        <div>Call or WhatsApp:</div>
-                        <h4>016-4432630</h4>
-                        <p>MDEE Enterprise</p>
-                        <p class="footer-address">
-                            No. 28, Blok C, Kompleks Perda Food Park,<br />Taman Industri Asas Tani, Kubang
-                            Menerong,<br />13300 Tasek Gelugor, Pulau Pinang
-                        </p>
+                        <div>Customer Service / WhatsApp:</div>
+                        <h4><a href="https://wa.me/601156976811" target="_blank" rel="noopener" aria-label="WhatsApp customer service on +60 11-5697 6811">+60 11-5697 6811</a></h4>
+                        <p><strong>M'DEELICIOUS</strong> — online brand<br />MDEE PRIMA SDN. BHD.<br />Company No.: 202101022844</p>
+                        <p><a href="mailto:mdeeliciousofficial@gmail.com">mdeeliciousofficial@gmail.com</a></p>
+                        <p class="footer-address">No. 19, Blok B, Kompleks PERDA Food Park, Kubang Menerong, 13300 Tasik Gelugor, Pulau Pinang, Malaysia.</p>
+                        <p>Monday–Friday: 8:00 AM–5:00 PM<br />Saturday: 8:00 AM–1:00 PM<br />Sunday: Closed</p>
                     </div>
                 </div>
                 <div class="w-layout-grid grid-footer-copyright">
                     <div class="footer-copyright-center">
-                        &copy; 2026 MDEE Enterprise. All rights reserved.
+                        © 2026 MDEE PRIMA SDN. BHD. (202101022844). All rights reserved.
                     </div>
                 </div>
             </div>
@@ -1986,11 +1940,10 @@
                 />
             </div>
         </section>
-        <!-- TO VERIFY: WhatsApp number 016-4432630 (wa.me/60164432630) -->
         <a
             aria-label="Chat with M’Dee on WhatsApp"
             class="wa-float"
-            href="https://wa.me/60164432630"
+            href="https://wa.me/601156976811"
             rel="noopener"
             target="_blank"
         >
