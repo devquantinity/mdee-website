@@ -1037,7 +1037,7 @@ html {scroll-behavior:smooth}
 .recipe-v1 .recipe-cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-top:30px}
 .recipe-v1 .recipe-card {background:#fff;border:1px solid #eddad1;border-radius:17px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 26px rgba(74,16,20,.035)}
 .recipe-v1 .recipe-card-media {height:245px;position:relative;overflow:hidden;background:#e8d4c4}
-.recipe-v1 .recipe-card-media img {width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.recipe-v1 .recipe-card-media img {width:100%;height:100%;object-fit:cover;object-position:center center;display:block;transition:transform .5s ease}
 .recipe-v1 .recipe-card:hover .recipe-card-media img {transform:scale(1.035)}
 .recipe-v1 .recipe-card-media::after {content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(22,10,7,.24));pointer-events:none}
 .recipe-v1 .recipe-card-badge {position:absolute;left:16px;top:16px;z-index:1;border-radius:100px;background:#fffaf2;color:#6b2529;font-size:12px;font-weight:700;letter-spacing:.035em;padding:8px 13px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
@@ -1606,44 +1606,36 @@ html {scroll-behavior:smooth}
     <div class="container w-container">
       <div class="recipe-section-head">
         <div><div class="recipe-mini-label">Explore more flavours</div><h2 id="more-recipes-title">More Penang favourites</h2></div>
-        <p class="recipe-section-note">Recipe ideas to explore. Detailed cooking methods and measurements for these dishes are being prepared for publication.</p>
+        <p class="recipe-section-note">Draft cooking guides for Mi Goreng Mamak and Nasi Goreng Kampung use one 45g sachet for one serving. Review these pages before publication.</p>
       </div>
       <div class="recipe-cards">
         <article class="recipe-card">
           <div class="recipe-card-media">
             <img src="asset/recipes/mi-goreng-mamak-foto-rujukan.webp" alt="Mi Goreng Mamak with a sunny-side-up egg in a green bowl" loading="lazy">
-            <span class="recipe-card-badge">Cooking guide coming soon</span>
+            <span class="recipe-card-badge">Guide draft available</span>
           </div>
           <div class="recipe-card-body">
-            <div class="recipe-card-category">NOODLES · M'DEE COOKING PASTE</div>
+            <div class="recipe-card-category">NOODLES · M'DEE 45G SACHET</div>
             <h3>Mi Goreng Mamak</h3>
-            <p>A Malaysian favourite with bold, savoury flavour. M'DEE Pes Mi Goreng Mamak is the featured product for this upcoming recipe.</p>
-            <div class="recipe-card-end"><a class="recipe-card-action" href="https://wa.me/601156976811?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20cara%20memasak%20Mi%20Goreng%20Mamak%20menggunakan%20produk%20M%E2%80%99DEE." target="_blank" rel="noopener noreferrer">Ask us about cooking it →</a></div>
+            <p>Enjoy Malaysian-style Mi Goreng Mamak at home with M'DEE seasoning paste. One 45g sachet is intended for one serving of fried noodles.</p>
+            <div class="recipe-card-end"><a class="recipe-card-action" href="/mi-goreng-mamak.html">View Recipe (Draft) →</a></div>
           </div>
         </article>
         <article class="recipe-card">
           <div class="recipe-card-media">
-            <div class="recipe-visual-ngk" role="img" aria-label="Decorative Nasi Goreng Kampung recipe title graphic; no dish photo yet"></div>
-            <span class="recipe-card-badge">Cooking guide coming soon</span>
+            <img src="asset/recipes/MDEE_RECIPES_NGK_HIDANGAN.webp" alt="AI-generated serving illustration of Nasi Goreng Kampung with egg and vegetables" loading="lazy">
+            <span class="recipe-card-badge">Guide draft available</span>
           </div>
           <div class="recipe-card-body">
-            <div class="recipe-card-category">FRIED RICE · M'DEE COOKING PASTE</div>
+            <div class="recipe-card-category">FRIED RICE · M'DEE 45G SACHET</div>
             <h3>Nasi Goreng Kampung</h3>
-            <p>A comforting fried rice favourite. Our forthcoming guide will feature M'DEE Pes Nasi Goreng Kampung, available in a 230g jar.</p>
-            <div class="recipe-card-end"><a class="recipe-card-action" href="https://wa.me/601156976811?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20cara%20memasak%20Nasi%20Goreng%20Kampung%20menggunakan%20Pes%20M%E2%80%99DEE%20230g." target="_blank" rel="noopener noreferrer">Ask us about cooking it →</a></div>
+            <p>Discover a delicious plate of Malaysian-style Nasi Goreng Kampung using one M'DEE 45g seasoning sachet for one serving.</p>
+            <div class="recipe-card-end"><a class="recipe-card-action" href="/nasi-goreng-kampung.html">View Recipe (Draft) →</a></div>
           </div>
         </article>
         <article class="recipe-card">
-          <div class="recipe-card-media">
-            <div class="recipe-visual-sambal" role="img" aria-label="Decorative sambal title graphic; serving ideas under development"></div>
-            <span class="recipe-card-badge">Serving ideas coming soon</span>
-          </div>
-          <div class="recipe-card-body">
-            <div class="recipe-card-category">SAMBAL · SERVING INSPIRATION</div>
-            <h3>Sambal favourites</h3>
-            <p>Ideas featuring M'DEE sambal selections such as Petai Bilis, Talang Masin and Sambal Tumis. Detailed pairings will be added after review.</p>
-            <div class="recipe-card-end"><a class="recipe-card-action" href="https://wa.me/601156976811?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20cara%20menikmati%20produk%20sambal%20M%E2%80%99DEE." target="_blank" rel="noopener noreferrer">Ask us about our sambal →</a></div>
-          </div>
+          <div class="recipe-card-media"><img src="asset/recipes/MDEE_RECIPES_SAMBAL_HIDANGAN.webp" alt="AI-generated serving illustration of ready-to-eat sambal with anchovies, petai, egg and cucumber" loading="lazy"><span class="recipe-card-badge">Ready to eat</span></div>
+          <div class="recipe-card-body"><div class="recipe-card-category">READY TO EAT · SERVING IDEAS</div><h3>Sambal M'DEE</h3><p>Ready to eat and easy to enjoy. Serve M'DEE sambal straight from the pack with rice or your favourite dishes, spoon it over lauk, or pair it with ikan bakar, grilled chicken, eggs and vegetables. Simply serve and enjoy.</p></div>
         </article>
       </div>
     </div>
