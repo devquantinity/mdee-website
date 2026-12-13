@@ -8,14 +8,14 @@
     <head>
         <meta charset="utf-8" />
         <link crossorigin="anonymous" href="https://cdn.prod.website-files.com" rel="preconnect" />
-        <title>Recipes — What To Cook With M’Dee</title>
+        <title>Recipes | Cook Penang Favourites with M'DEELICIOUS</title>
         <meta
-            content="What to cook with M’Dee. Start with Penang char koay teow, ready in about ten minutes with our paste or sauce."
+            content="Explore authentic Penang cooking inspiration with M'DEE: Char Koay Teow, Mi Goreng Mamak, Nasi Goreng Kampung and sambal."
             name="description"
         />
-        <meta content="M’Dee — Rahsia rasa ori Penang" property="og:title" />
+        <meta content="M'DEELICIOUS Recipes — Authentic Penang Flavours" property="og:title" />
         <meta
-            content="What to cook with M’Dee. Start with Penang char koay teow, ready in about ten minutes with our paste or sauce."
+            content="Explore authentic Penang cooking inspiration with M'DEE: Char Koay Teow, Mi Goreng Mamak, Nasi Goreng Kampung and sambal."
             property="og:description"
         />
         <meta content="https://www.mdeelicious.com/recipes.html" property="og:url" />
@@ -23,10 +23,10 @@
         <meta content="https://www.mdeelicious.com/asset/og-image.jpg" property="og:image" />
         <meta content="1200" property="og:image:width" />
         <meta content="630" property="og:image:height" />
-        <meta content="M’Dee Sos Char Kuey Teow and Sos Mi Goreng Mamak bottles" property="og:image:alt" />
-        <meta content="M’Dee — Rahsia rasa ori Penang" name="twitter:title" />
+        <meta content="M'DEE recipes and authentic Penang cooking" property="og:image:alt" />
+        <meta content="M'DEELICIOUS Recipes — Authentic Penang Flavours" name="twitter:title" />
         <meta
-            content="What to cook with M’Dee. Start with Penang char koay teow, ready in about ten minutes with our paste or sauce."
+            content="Explore authentic Penang cooking inspiration with M'DEE: Char Koay Teow, Mi Goreng Mamak, Nasi Goreng Kampung and sambal."
             name="twitter:description"
         />
         <meta content="https://www.mdeelicious.com/asset/og-image.jpg" name="twitter:image" />
@@ -1001,6 +1001,81 @@
                     text-align: center;
                 }
             }
+
+/* ==============================================================
+   M'DEELICIOUS Recipes V1 — page-scoped enhancements, Dec 2026.
+   Preserves original Webflow navbar and typography; no backend.
+   ============================================================= */
+html {scroll-behavior:smooth}
+.recipe-v1 {color:#4a1014; background:#fff}
+.recipe-v1 *, .mdee-recipe-footer * { box-sizing:border-box }
+.recipe-v1 .recipes-hero {padding:92px 0 72px;background:#fbf4ea;position:relative;overflow:hidden}
+.recipe-v1 .recipes-hero:after {content:"";position:absolute;width:340px;height:340px;right:-110px;top:-130px;border:1px solid rgba(74,16,20,.12);border-radius:50%;box-shadow:0 0 0 55px rgba(74,16,20,.023),0 0 0 110px rgba(74,16,20,.015);pointer-events:none}
+.recipe-v1 .recipe-hero-flex {display:flex;align-items:flex-end;justify-content:space-between;gap:36px;position:relative;z-index:1}
+.recipe-v1 .recipe-hero-copy {max-width:800px}
+.recipe-v1 .recipe-hero-title {font-family:"Nuosu SIL",Georgia,serif;line-height:1.08;font-weight:400;font-size:clamp(48px,5.4vw,78px);margin:12px 0 23px;letter-spacing:-.025em}
+.recipe-v1 .recipe-hero-lead {max-width:650px;font-size:17px;line-height:1.75;color:#63383a;margin:0}
+.recipe-v1 .recipe-hero-actions {display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:31px}
+.recipe-v1 .recipe-primary-btn,.recipe-v1 .recipe-outline-btn {display:inline-flex;align-items:center;justify-content:center;border-radius:8px;min-height:50px;padding:13px 23px;text-align:center;font-size:15px;font-weight:600;text-decoration:none!important;transition:transform .2s ease,background .2s ease;border:1px solid #4a1014}
+.recipe-v1 .recipe-primary-btn {background:#4a1014;color:#fff}
+.recipe-v1 .recipe-outline-btn {background:transparent;color:#4a1014}
+.recipe-v1 .recipe-primary-btn:hover {background:#7a2028;color:#fff;transform:translateY(-2px)}
+.recipe-v1 .recipe-outline-btn:hover {background:#4a1014;color:#fff;transform:translateY(-2px)}
+.recipe-v1 .recipe-hero-stamp {font-size:12px;max-width:210px;min-width:166px;line-height:1.6;color:#7b5551;letter-spacing:.08em;text-transform:uppercase;border-left:1px solid #c2a69e;padding:12px 0 12px 18px}
+.recipe-v1 .recipe-feature-section {padding-top:74px;padding-bottom:74px}
+.recipe-v1 .recipe-section-head {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:28px}
+.recipe-v1 .recipe-mini-label {font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#a05c52;font-weight:700}
+.recipe-v1 .recipe-section-head h2 {font-family:"Nuosu SIL",Georgia,serif;font-size:clamp(37px,4vw,58px);font-weight:400;line-height:1.1;margin:9px 0 0}
+.recipe-v1 .recipe-section-note {color:#825a55;max-width:380px;font-size:14px;line-height:1.6;margin:0}
+.recipe-v1 .recipe-feature {padding:24px;gap:40px;grid-template-columns:1fr 1fr;border-radius:20px;box-shadow:0 18px 60px rgba(74,16,20,.06);background:#fff;align-items:center}
+.recipe-v1 .recipe-feature-image img {border-radius:14px;aspect-ratio:1.12 / 1;width:100%;object-fit:cover}
+.recipe-v1 .recipe-feature-content {padding:18px 24px 18px 0}
+.recipe-v1 .recipe-feature-title {font-family:"Nuosu SIL",Georgia,serif;font-weight:400;font-size:clamp(40px,4.2vw,64px);line-height:1.1;margin:0 0 17px}
+.recipe-v1 .recipe-feature-text {font-size:16px;line-height:1.8;color:#6b4141;margin-bottom:24px}
+.recipe-v1 .recipe-facts {gap:8px;margin-bottom:25px}
+.recipe-v1 .recipe-fact {font-size:13px;background:#fcf5ef;padding:9px 13px;line-height:1.4}
+.recipe-v1 .recipe-feature-cta {border-radius:8px;padding:16px 23px;font-weight:600}
+.recipe-v1 .recipe-collection {padding:75px 0 85px;background:#fbf4ea}
+.recipe-v1 .recipe-cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-top:30px}
+.recipe-v1 .recipe-card {background:#fff;border:1px solid #eddad1;border-radius:17px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 26px rgba(74,16,20,.035)}
+.recipe-v1 .recipe-card-media {height:245px;position:relative;overflow:hidden;background:#e8d4c4}
+.recipe-v1 .recipe-card-media img {width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.recipe-v1 .recipe-card:hover .recipe-card-media img {transform:scale(1.035)}
+.recipe-v1 .recipe-card-media::after {content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(22,10,7,.24));pointer-events:none}
+.recipe-v1 .recipe-card-badge {position:absolute;left:16px;top:16px;z-index:1;border-radius:100px;background:#fffaf2;color:#6b2529;font-size:12px;font-weight:700;letter-spacing:.035em;padding:8px 13px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.recipe-v1 .recipe-card-body {padding:26px 25px 28px;display:flex;flex-direction:column;flex:1;gap:11px}
+.recipe-v1 .recipe-card-category {font-size:12px;color:#9e7164;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.recipe-v1 .recipe-card h3 {font-family:"Nuosu SIL",Georgia,serif;font-size:31px;font-weight:400;line-height:1.15;margin:0}
+.recipe-v1 .recipe-card p {font-size:14px;color:#6b4141;line-height:1.68;margin:0}
+.recipe-v1 .recipe-card-end {margin-top:auto;padding-top:12px}
+.recipe-v1 .recipe-card-action {border-radius:7px;background:#fff5ec;border:1px solid #dcc4b8;color:#4a1014;padding:12px 16px;display:inline-flex;min-height:45px;align-items:center;text-decoration:none!important;font-size:13px;font-weight:600}
+.recipe-v1 .recipe-card-action:hover {background:#4a1014;color:#fff}
+.recipe-v1 .recipe-visual-ngk {height:100%;display:flex;justify-content:center;align-items:center;background:radial-gradient(circle at 27% 22%,#f1ceaf 0,#e3bb95 25%,transparent 55%),linear-gradient(145deg,#8b3d31,#4a1014);position:relative;overflow:hidden}
+.recipe-v1 .recipe-visual-ngk:before {content:"";width:185px;height:185px;background:#f8ebdc;border:8px solid #d7b797;border-radius:50%;box-shadow:0 14px 24px rgba(0,0,0,.25),inset 0 0 0 9px #fff7ec}
+.recipe-v1 .recipe-visual-ngk:after {content:"NASI GORENG\\A KAMPUNG";white-space:pre;position:absolute;z-index:1;text-align:center;font-family:"Nuosu SIL",Georgia,serif;font-size:25px;line-height:1.1;color:#6a1d1e;letter-spacing:.01em}
+.recipe-v1 .recipe-visual-sambal {height:100%;display:flex;justify-content:center;align-items:center;background:radial-gradient(circle at 50% 37%,#f0ac66 0,#a8372b 29%,transparent 30%),repeating-linear-gradient(35deg,#7e2426 0,#7e2426 15px,#86292b 15px,#86292b 30px)}
+.recipe-v1 .recipe-visual-sambal:after {content:"SAMBAL";font-family:"Nuosu SIL",Georgia,serif;color:#fff6ea;font-size:39px;text-shadow:0 3px 12px rgba(0,0,0,.5);letter-spacing:.03em}
+.recipe-v1 .recipe-help-band {background:#4a1014;color:#fff;padding:52px 0}
+.recipe-v1 .recipe-help-grid {display:flex;align-items:center;justify-content:space-between;gap:26px}
+.recipe-v1 .recipe-help-grid h2 {font-family:"Nuosu SIL",Georgia,serif;font-weight:400;font-size:clamp(31px,3.5vw,46px);margin:7px 0 10px;color:#fff}
+.recipe-v1 .recipe-help-grid p {max-width:680px;font-size:15px;color:#f6dfd8;line-height:1.7;margin:0}
+.recipe-v1 .recipe-help-band .recipe-primary-btn {background:#fff5ec;color:#4a1014;border-color:#fff5ec;flex-shrink:0}
+.recipe-v1 .recipe-help-band .recipe-primary-btn:hover {background:#f0d8c6;color:#4a1014}
+.mdee-recipe-footer {background:#fbf4ea!important;color:#4a1014;padding:60px 0 24px;position:relative}
+.mdee-recipe-footer .mdee-footer-grid {display:grid;grid-template-columns:1.4fr .8fr 1.25fr;gap:45px;align-items:start}
+.mdee-recipe-footer .mdee-footer-intro {max-width:315px;font-size:14px;line-height:1.7;color:#6c4443;margin:14px 0 0}
+.mdee-recipe-footer .mdee-footer-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.mdee-recipe-footer .mdee-footer-links a {color:#4a1014;text-decoration:none;font-size:14px;padding:2px 0}
+.mdee-recipe-footer .mdee-footer-links a:hover {text-decoration:underline}
+.mdee-recipe-footer .mdee-footer-contact {font-size:13px;line-height:1.7;color:#6c4443}
+.mdee-recipe-footer .mdee-footer-contact strong {font-size:15px;color:#4a1014}
+.mdee-recipe-footer .mdee-footer-contact a {color:#4a1014;text-decoration:underline;overflow-wrap:anywhere}
+.mdee-recipe-footer .mdee-footer-contact p {margin:9px 0}
+.mdee-recipe-footer .mdee-footer-bottom {border-top:1px solid #e6d6ca;margin-top:38px;padding-top:22px;color:#785651;font-size:12px;line-height:1.6}
+@media(max-width:991px){.recipe-v1 .recipe-feature {grid-template-columns:1fr}.recipe-v1 .recipe-feature-content{padding:8px 8px 10px}.recipe-v1 .recipe-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.recipe-v1 .recipe-hero-stamp{display:none}.mdee-recipe-footer .mdee-footer-grid{grid-template-columns:1fr 1fr;gap:35px}.mdee-recipe-footer .mdee-footer-brand{grid-column:1/-1}}
+@media(max-width:767px){.recipe-v1 .recipes-hero{padding:50px 0 54px}.recipe-v1 .recipe-hero-title{font-size:clamp(39px,9vw,52px)}.recipe-v1 .recipe-hero-lead{font-size:15px}.recipe-v1 .recipe-feature-section{padding-top:48px;padding-bottom:55px}.recipe-v1 .recipe-feature{padding:14px;gap:18px;border-radius:15px}.recipe-v1 .recipe-feature-image img{aspect-ratio:1.32/1}.recipe-v1 .recipe-feature-content{padding:12px 10px}.recipe-v1 .recipe-feature-title{font-size:40px}.recipe-v1 .recipe-collection{padding:55px 0 64px}.recipe-v1 .recipe-cards{grid-template-columns:1fr}.recipe-v1 .recipe-card-media{height:235px}.recipe-v1 .recipe-section-head h2{font-size:43px}.recipe-v1 .recipe-help-grid{flex-direction:column;align-items:stretch}.recipe-v1 .recipe-help-grid .recipe-primary-btn{width:100%}.mdee-recipe-footer .mdee-footer-grid{grid-template-columns:1fr;gap:25px}.mdee-recipe-footer .mdee-footer-brand{grid-column:auto}.recipe-v1 .recipe-hero-actions .recipe-primary-btn,.recipe-v1 .recipe-hero-actions .recipe-outline-btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.recipe-v1 *{transition:none!important}html{scroll-behavior:auto}}
+
         </style>
     </head>
     <body>
@@ -1022,18 +1097,18 @@
                         ><a class="nav-link w-nav-link" href="/our-story.html">Our story</a
                         ><a class="nav-link w-nav-link" href="/contact.html">Contact</a>
                     </nav>
-                    <a class="w-nav-brand" href="/" id="w-node-_7e1b0c2e-5e38-0a09-6d7a-0a8659b16665-59b16659"
+                    <a aria-label="M'DEELICIOUS home" class="w-nav-brand" href="/" id="w-node-_7e1b0c2e-5e38-0a09-6d7a-0a8659b16665-59b16659"
                         ><img
-                            alt=""
+                            alt="M'DEELICIOUS"
                             class="logo"
                             loading="lazy"
                             src="asset/logo-web.png"
                     /></a>
                     <div class="nav-button-wrap" id="w-node-_7e1b0c2e-5e38-0a09-6d7a-0a8659b16667-59b16659">
                         <a
-                            aria-label="WhatsApp M’Dee on 016-4432630"
+                            aria-label="WhatsApp M’Dee on +60 11-5697 6811"
                             class="nav-wa"
-                            href="https://wa.me/60164432630"
+                            href="https://wa.me/601156976811"
                             rel="noopener"
                             target="_blank"
                             ><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -1044,7 +1119,7 @@
                                     d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.28-1.38a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23a8.23 8.23 0 0 1 8.23 8.24c0 4.54-3.69 8.22-8.23 8.22z"
                                 />
                             </svg>
-                            <span>016-4432630</span></a
+                            <span>+60 11-5697 6811</span></a
                         >
                         <a class="button-dark w-button" href="/home-shop.html">Shop products</a>
                         <div class="nav-social">
@@ -1490,154 +1565,131 @@
                 </div>
             </div>
         </div>
-        <div class="recipes-hero section-spacing">
-            <div class="container w-container">
-                <div class="page-eyebrow">Recipes</div>
-                <div class="section-title">
-                    <h1 class="inner-hero-tile">What you can cook<br /></h1>
-                </div>
-                <p class="page-lead">
-                    Every M’Dee bottle is built around one dish. Open it, and most of the cooking is already
-                    behind you. Here is the first one, with more on the way.
-                </p>
-            </div>
+
+<main class="recipe-v1" id="main-content">
+  <div class="recipes-hero">
+    <div class="container w-container">
+      <div class="recipe-hero-flex">
+        <div class="recipe-hero-copy">
+          <div class="page-eyebrow">M'DEELICIOUS RECIPES</div>
+          <h1 class="recipe-hero-title">Cook Penang Favourites<br>with M'DEE</h1>
+          <p class="recipe-hero-lead">Bring the flavours of Penang to your own kitchen. Discover cooking inspiration for Char Koay Teow, Mi Goreng Mamak and Nasi Goreng Kampung using M'DEE sauces and cooking pastes.</p>
+          <div class="recipe-hero-actions">
+            <a class="recipe-primary-btn" href="#recipes">Explore recipes</a>
+            <a class="recipe-outline-btn" href="/how-it-works.html">Char Koay Teow cooking guide</a>
+          </div>
         </div>
-        <div class="recipe-feature-section section-spacing-bottom">
-            <div class="container w-container">
-                <a class="recipe-feature" href="/how-it-works.html">
-                    <div class="recipe-feature-image">
-                        <img
-                            alt="A plate of Penang char koay teow"
-                            loading="eager"
-                            src="asset/GAMBAR%20CHAR%20KOAY%20TEOW.png"
-                        />
-                    </div>
-                    <div class="recipe-feature-content">
-                        <div class="recipe-tag">Penang classic</div>
-                        <h2 class="recipe-feature-title">Char koay teow</h2>
-                        <p class="recipe-feature-text">
-                            Flat rice noodles, prawns, egg, beansprouts and kucai, tossed hard in a hot wok. The
-                            sauce is the part that takes twenty years to get right, and that part is already in the
-                            bottle.
-                        </p>
-                        <div class="recipe-facts">
-                            <span class="recipe-fact"
-                                ><img alt="" loading="lazy" src="asset/icons/color/clock.png" />About 10 minutes</span
-                            ><span class="recipe-fact"
-                                ><img alt="" loading="lazy" src="asset/icons/color/wok.png" />One wok</span
-                            ><span class="recipe-fact"
-                                ><img alt="" loading="lazy" src="asset/icons/color/prawn.png" />Serves two</span
-                            >
-                        </div>
-                        <span class="recipe-feature-cta">See how to cook it</span>
-                    </div>
-                </a>
-            </div>
+        <p class="recipe-hero-stamp">RAHSIA RASA ORI PENANG<br>From our kitchen to yours</p>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-feature-section" id="recipes">
+    <div class="container w-container">
+      <div class="recipe-section-head">
+        <div><div class="recipe-mini-label">Start here</div><h2>Featured cooking guide</h2></div>
+        <p class="recipe-section-note">A practical guide already available on our website, with separate instructions for M'DEE paste and sauce.</p>
+      </div>
+      <a class="recipe-feature" href="/how-it-works.html" aria-label="View Penang Char Koay Teow cooking guide">
+        <div class="recipe-feature-image"><img src="asset/GAMBAR%20CHAR%20KOAY%20TEOW.png" alt="Penang Char Koay Teow with prawns, egg, bean sprouts and chives" loading="eager"></div>
+        <div class="recipe-feature-content">
+          <div class="recipe-tag">PENANG FAVOURITE · GUIDE AVAILABLE</div>
+          <h2 class="recipe-feature-title">Char Koay Teow</h2>
+          <p class="recipe-feature-text">Enjoy this Penang favourite with flat rice noodles, prawns, egg, bean sprouts and chives. Explore the existing M'DEE cooking guide for two methods: using cooking paste or using sauce.</p>
+          <div class="recipe-facts">
+            <span class="recipe-fact">✓ Paste or sauce</span>
+            <span class="recipe-fact">✓ Step-by-step guide</span>
+          </div>
+          <span class="recipe-feature-cta">View cooking guide →</span>
         </div>
-        <div class="recipe-soon-section section-spacing-bottom">
-            <div class="container w-container">
-                <div class="section-title"><h2>Coming next</h2></div>
-                <div class="grid-recipe-soon">
-                    <div class="recipe-soon">
-                        <img alt="" class="recipe-soon-icon" loading="lazy" src="asset/icons/color/wok.png" />
-                        <h6>Mi goreng mamak</h6>
-                        <p>With Perencah Mi Goreng Mamak.</p>
-                    </div>
-                    <div class="recipe-soon">
-                        <img alt="" class="recipe-soon-icon" loading="lazy" src="asset/icons/color/mortar.png" />
-                        <h6>Nasi goreng kampung</h6>
-                        <p>With Perencah Nasi Goreng Kampung.</p>
-                    </div>
-                    <div class="recipe-soon">
-                        <img alt="" class="recipe-soon-icon" loading="lazy" src="asset/icons/color/chilli.png" />
-                        <h6>Sambal on anything</h6>
-                        <p>Petai bilis, talang masin, sambal tumis.</p>
-                    </div>
-                </div>
-                <div class="page-actions recipe-soon-actions">
-                    <a class="button w-button" href="/home-shop.html">Shop the range</a>
-                    <a
-                        class="button page-button-ghost w-button"
-                        href="https://wa.me/60164432630"
-                        rel="noopener"
-                        target="_blank"
-                        >Ask us a cooking question</a
-                    >
-                </div>
-            </div>
-        </div>
-        <section class="footer section-spacing-top">
-            <div class="container w-container">
-                <div class="footer-wrapper">
-                    <div class="footer-item">
-                        <div class="footer-about">
-                            <a class="footer-brand w-inline-block" href="/"
-                                ><img
-                                    alt=""
-                                    class="logo"
-                                    loading="lazy"
-                                    src="asset/logo-web.png"
-                            /></a>
-                            <div class="footer-app">
-                                <p class="footer-app-title">Find us on Shopee, Lazada, TikTok Shop and at Mydin, Sunshine and Agrobazaar.</p>
-                            </div>
-                        </div>
-                        <div class="footer-links">
-                            <div class="footer-links-block" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a269-8591a259">
-                                <a class="footer-link" href="/">Home</a
-                                ><a class="footer-link" href="/home-shop.html">Home Shop</a
-                                ><a class="footer-link" href="/home-shop.html">Products (CMS)</a
-                                ><a class="footer-link" href="/home-shop.html">Shop (Ecom)</a
-                                ><a aria-current="page" class="footer-link w--current" href="/recipes.html">Recipes</a>
-                            </div>
-                            <div class="footer-links-block" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a272-8591a259">
-                                <a class="footer-link" href="/our-story.html">Our Story</a
-                                                                ><a class="footer-link" href="/how-it-works.html">How To Cook</a
-                                ><a class="footer-link" href="/our-story.html">Our Founder</a
-                                ><a class="footer-link" href="/home-shop.html">Where To Buy</a
-                                ><a class="footer-link" href="/contact.html">Contact</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="footer-contact" id="w-node-ed138bd9-6e00-f035-78ea-10fd8591a27b-8591a259">
-                        <!-- TO VERIFY: phone and address below are from a 2017 listing for MDEE Enterprise -->
-                        <div>Call or WhatsApp:</div>
-                        <h4>016-4432630</h4>
-                        <p>MDEE Enterprise</p>
-                        <p class="footer-address">
-                            No. 28, Blok C, Kompleks Perda Food Park,<br />Taman Industri Asas Tani, Kubang
-                            Menerong,<br />13300 Tasek Gelugor, Pulau Pinang
-                        </p>
-                    </div>
-                </div>
-                <div class="w-layout-grid grid-footer-copyright">
-                    <div class="footer-copyright-center">
-                        &copy; 2026 MDEE Enterprise. All rights reserved.
-                    </div>
-                </div>
-            </div>
-            <div class="decoration shape-6">
-                <img
-                    alt=""
-                    class="shape-6"
-                    loading="lazy"
-                    src="asset/icons/pandan.png"
-                />
-            </div>
-            <div class="decoration shape-7">
-                <img
-                    alt=""
-                    class="shape-7"
-                    loading="lazy"
-                    src="asset/icons/chilli.png"
-                />
-            </div>
-        </section>
-        <!-- TO VERIFY: WhatsApp number 016-4432630 (wa.me/60164432630) -->
+      </a>
+    </div>
+  </div>
+  <section class="recipe-collection" id="more-recipes" aria-labelledby="more-recipes-title">
+    <div class="container w-container">
+      <div class="recipe-section-head">
+        <div><div class="recipe-mini-label">Explore more flavours</div><h2 id="more-recipes-title">More Penang favourites</h2></div>
+        <p class="recipe-section-note">Recipe ideas to explore. Detailed cooking methods and measurements for these dishes are being prepared for publication.</p>
+      </div>
+      <div class="recipe-cards">
+        <article class="recipe-card">
+          <div class="recipe-card-media">
+            <img src="asset/recipes/mi-goreng-mamak-foto-rujukan.webp" alt="Mi Goreng Mamak with a sunny-side-up egg in a green bowl" loading="lazy">
+            <span class="recipe-card-badge">Cooking guide coming soon</span>
+          </div>
+          <div class="recipe-card-body">
+            <div class="recipe-card-category">NOODLES · M'DEE COOKING PASTE</div>
+            <h3>Mi Goreng Mamak</h3>
+            <p>A Malaysian favourite with bold, savoury flavour. M'DEE Pes Mi Goreng Mamak is the featured product for this upcoming recipe.</p>
+            <div class="recipe-card-end"><a class="recipe-card-action" href="https://wa.me/601156976811?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20cara%20memasak%20Mi%20Goreng%20Mamak%20menggunakan%20produk%20M%E2%80%99DEE." target="_blank" rel="noopener noreferrer">Ask us about cooking it →</a></div>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <div class="recipe-card-media">
+            <div class="recipe-visual-ngk" role="img" aria-label="Decorative Nasi Goreng Kampung recipe title graphic; no dish photo yet"></div>
+            <span class="recipe-card-badge">Cooking guide coming soon</span>
+          </div>
+          <div class="recipe-card-body">
+            <div class="recipe-card-category">FRIED RICE · M'DEE COOKING PASTE</div>
+            <h3>Nasi Goreng Kampung</h3>
+            <p>A comforting fried rice favourite. Our forthcoming guide will feature M'DEE Pes Nasi Goreng Kampung, available in a 230g jar.</p>
+            <div class="recipe-card-end"><a class="recipe-card-action" href="https://wa.me/601156976811?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20cara%20memasak%20Nasi%20Goreng%20Kampung%20menggunakan%20Pes%20M%E2%80%99DEE%20230g." target="_blank" rel="noopener noreferrer">Ask us about cooking it →</a></div>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <div class="recipe-card-media">
+            <div class="recipe-visual-sambal" role="img" aria-label="Decorative sambal title graphic; serving ideas under development"></div>
+            <span class="recipe-card-badge">Serving ideas coming soon</span>
+          </div>
+          <div class="recipe-card-body">
+            <div class="recipe-card-category">SAMBAL · SERVING INSPIRATION</div>
+            <h3>Sambal favourites</h3>
+            <p>Ideas featuring M'DEE sambal selections such as Petai Bilis, Talang Masin and Sambal Tumis. Detailed pairings will be added after review.</p>
+            <div class="recipe-card-end"><a class="recipe-card-action" href="https://wa.me/601156976811?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20cara%20menikmati%20produk%20sambal%20M%E2%80%99DEE." target="_blank" rel="noopener noreferrer">Ask us about our sambal →</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="recipe-help-band" aria-labelledby="recipe-help-title">
+    <div class="container w-container">
+      <div class="recipe-help-grid">
+        <div><div class="recipe-mini-label" style="color:#efd2bd">LET'S COOK</div><h2 id="recipe-help-title">Not sure which M'DEE product to use?</h2>
+          <p>Explore our product range, or ask our team about a cooking paste, sauce or sambal. We'll help point you to the right product.</p></div>
+        <a class="recipe-primary-btn" href="/home-shop.html">Explore M'DEE products →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="mdee-recipe-footer" role="contentinfo">
+  <div class="container w-container">
+    <div class="mdee-footer-grid">
+      <div class="mdee-footer-brand">
+        <a href="/" aria-label="M'DEELICIOUS — Home"><img class="logo" src="asset/logo-web.png" alt="M'DEELICIOUS logo" loading="lazy"></a>
+        <p class="mdee-footer-intro">Authentic Penang flavours made easy with M'DEE sauces, cooking pastes and sambal.</p>
+        <p class="mdee-footer-intro" style="margin-top:7px"><strong>MDEE PRIMA SDN. BHD.</strong><br>Company No. 202101022844</p>
+      </div>
+      <nav aria-label="Footer navigation" class="mdee-footer-links">
+        <a href="/">Home</a><a href="/our-story.html">Our Story</a>
+        <a href="/home-shop.html">Products</a><a href="/how-it-works.html">How to Cook</a>
+        <a href="/recipes.html" aria-current="page">Recipes</a><a href="/contact.html">Contact</a>
+      </nav>
+      <div class="mdee-footer-contact">
+        <strong>Contact M'DEELICIOUS</strong>
+        <p>WhatsApp: <a href="https://wa.me/601156976811" rel="noopener noreferrer" target="_blank">+60 11-5697 6811</a></p>
+        <p>Email: <a href="mailto:mdeeliciousofficial@gmail.com">mdeeliciousofficial@gmail.com</a></p>
+        <p>No. 19, Blok B, Kompleks PERDA Food Park,<br>Kubang Menerong, 13300 Tasik Gelugor,<br>Pulau Pinang, Malaysia.</p>
+        <p>Mon–Fri: 8:00 AM–5:00 PM<br>Sat: 8:00 AM–1:00 PM<br>Sun: Closed</p>
+      </div>
+    </div>
+    <div class="mdee-footer-bottom">© 2026 MDEE PRIMA SDN. BHD. (202101022844). All rights reserved.</div>
+  </div>
+</footer>
+        <!-- WhatsApp business contact: +60 11-5697 6811 -->
         <a
             aria-label="Chat with M’Dee on WhatsApp"
             class="wa-float"
-            href="https://wa.me/60164432630"
+            href="https://wa.me/601156976811"
             rel="noopener"
             target="_blank"
         >
