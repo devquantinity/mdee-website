@@ -542,12 +542,11 @@
             .buy-tiktok {
                 border-color: rgba(74, 16, 20, 0.4);
             }
-            /* Floating WhatsApp button (bottom left) */
+            /* Recipes contact button stays in document flow, clear of page content. */
             .wa-float {
-                position: fixed;
-                left: 24px;
-                bottom: 24px;
-                z-index: 9990;
+                position: static;
+                margin: 16px 24px 24px;
+                width: fit-content;
                 display: inline-flex;
                 align-items: center;
                 gap: 10px;
@@ -579,12 +578,11 @@
             }
             @media screen and (max-width: 767px) {
                 .wa-float {
-                    left: 16px;
-                    bottom: 16px;
+                    margin: 16px;
                     padding: 14px;
                 }
                 .wa-float .wa-label {
-                    display: none;
+                    display: inline;
                 }
             }
             .w-webflow-badge,
