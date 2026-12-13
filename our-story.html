@@ -601,6 +601,14 @@
                 overflow: hidden !important;
             }
         </style>
+        <style id="founder-profile-layout">
+            /* One founder: center the portrait and give the full name its own responsive caption width. */
+            .team-section .grid-team { grid-template-columns: minmax(0, 640px); justify-content: center; }
+            .team-section .team-item { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 640px; margin-inline: auto; text-align: center; }
+            .team-section .team-image { width: 100%; max-width: 420px; height: auto; }
+            .team-section .team-title { width: 100%; max-width: 100%; margin: 20px 0 8px; font-size: clamp(18px, 3.4vw, 32px); line-height: 1.3; text-align: center; white-space: normal; text-wrap: balance; }
+            .team-section .team-item > p { width: 100%; margin: 0; line-height: 1.6; text-align: center; text-wrap: balance; }
+        </style>
     </head>
     <body>
         <div
