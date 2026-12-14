@@ -602,8 +602,73 @@
             }
         </style>
     <link rel="stylesheet" href="asset/site-footer.css">
+<style id="our-story-v3-layout">
+/* Our Story V3 only; all shared navigation/footer styles stay untouched. */
+/* Keep the existing WhatsApp link accessible in normal flow instead of covering the new biographies. */
+.our-story-v3-page .wa-float { position: relative; left: auto; bottom: auto; display: flex; width: fit-content; max-width: calc(100% - 40px); margin: 0 auto 32px; padding: 14px 18px; }
+.our-story-v3-page .wa-float .wa-label { display: inline; }
+.story-v3 { color: #4a1014; }
+.story-v3 p { font-size: 17px; line-height: 1.85; color: #74534e; margin: 0 0 20px; }
+.story-v3 h1 { font-size: clamp(42px,4.5vw,66px); line-height: 1.08; margin: 0 0 24px; letter-spacing: -.02em; }
+.story-v3 h2 { font-size: clamp(34px,3.7vw,50px); line-height: 1.13; margin: 0 0 28px; letter-spacing: -.015em; }
+.story-v3 .story-v3-subheading { font-size: 19px; line-height: 1.6; color: #4a1014; font-weight: 500; margin-bottom: 24px; }
+.story-v3 .story-v3-tagline { font-size: 14px; font-weight: 600; letter-spacing: .15em; color: #4a1014; margin: 28px 0 0; }
+.story-v3 .story-v3-hero { padding: 76px 0 80px; }
+.story-v3 .grid-about-page { grid-template-columns: minmax(0,1.08fr) minmax(0,.92fr); gap: 64px; align-items: center; }
+.story-v3 .about-content, .story-v3 .about-image-wrap, .story-v3 .mission-content, .story-v3 .mission-image-wrap { min-width: 0; }
+.story-v3 .about-image-2 { display: block; width: 100%; height: auto; }
+/* Keep the existing rotating herb decoration within the hero bounds. */
+.story-v3 .shape-12 { right: 40px; }
+.story-v3 .story-v3-section { padding: 80px 0; }
+.story-v3 .story-v3-reading { max-width: 880px; margin: 0 auto; }
+.story-v3 .story-v3-digital, .story-v3 .story-v3-closing { background: #fbf4ea; }
+.story-v3 .story-v3-milestone { padding: 28px 32px; margin: 30px 0; border-left: 4px solid #ae6850; background: #4a1014; color: #fffaf5; border-radius: 0 16px 16px 0; font-size: 22px; line-height: 1.7; }
+.story-v3 .story-v3-milestone strong { color: inherit; font-weight: 600; }
+.story-v3 .story-v3-commitment { padding: 80px 0; }
+.story-v3 .grid-mission { grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); gap: 64px; align-items: center; }
+.story-v3 .mission-content .button { margin-top: 26px; }
+.story-v3 .story-v3-people { padding: 80px 0; }
+.story-v3 .story-v3-leadership-intro { max-width: 900px; margin: 0 auto 44px; text-align: center; }
+.story-v3 .story-leaders-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 36px; max-width: 1120px; margin: 0 auto; align-items: stretch; }
+.story-v3 .story-profile { min-width: 0; display: flex; flex-direction: column; align-items: center; padding: 32px 28px; border: 1px solid #ead8cb; border-radius: 24px; background: #fff; }
+.story-v3 .story-profile-image { display: block; width: 100%; max-width: 360px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 50% 50% 18px 18px / 38% 38% 18px 18px; margin: 0 auto 28px; }
+.story-v3 .story-profile-name { font-size: clamp(24px,2.2vw,30px); line-height: 1.25; font-weight: 400; text-align: center; text-wrap: balance; width: 100%; min-height: 2.5em; margin: 0 0 16px; }
+.story-v3 .story-profile-roles { width: 100%; min-height: 58px; text-align: center; margin-bottom: 22px; }
+.story-v3 .story-profile-roles p { font-size: 15px; line-height: 1.65; margin: 0; color: #4a1014; }
+.story-v3 .story-profile-bio { width: 100%; }
+.story-v3 .story-profile-bio p { font-size: 16px; line-height: 1.8; }
+.story-v3 .story-profile-bio p:last-child { margin-bottom: 0; }
+.story-v3 .story-v3-closing { text-align: center; }
+.story-v3 .story-v3-closing-lines { margin: 28px 0; }
+.story-v3 .story-v3-closing-lines p { color: #4a1014; font-weight: 500; margin-bottom: 8px; }
+.story-v3 .story-v3-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.story-v3 .story-v3-secondary { background: transparent; color: #4a1014; border-color: #4a1014; }
+.story-v3 a:focus-visible { outline: 3px solid #ae6850; outline-offset: 4px; }
+@media (max-width: 991px) {
+ .story-v3 .grid-about-page, .story-v3 .grid-mission { gap: 30px; }
+ .story-v3 .story-profile { padding: 24px 18px; }
+ .story-v3 .story-leaders-grid { gap: 24px; }
+ .story-v3 .story-profile-image { max-width: 280px; }
+}
+@media (max-width: 767px) {
+ .story-v3 .story-v3-hero, .story-v3 .story-v3-section, .story-v3 .story-v3-commitment, .story-v3 .story-v3-people { padding: 48px 0; }
+ .story-v3 .grid-about-page, .story-v3 .grid-mission { grid-template-columns: minmax(0,1fr); gap: 34px; }
+ .story-v3 .about-content, .story-v3 .about-image-wrap, .story-v3 .mission-content, .story-v3 .mission-image-wrap { grid-area: auto !important; }
+ .story-v3 .story-v3-commitment .mission-content { order: -1; }
+ .story-v3 p { font-size: 16px; line-height: 1.8; }
+ .story-v3 .story-v3-subheading { font-size: 18px; }
+ .story-v3 .story-leaders-grid { grid-template-columns: minmax(0,1fr); gap: 28px; max-width: 480px; }
+ .story-v3 .story-profile { padding: 26px 22px; }
+ .story-v3 .story-profile-image { max-width: 280px; }
+ .story-v3 .story-profile-name { min-height: 0; font-size: 26px; }
+ .story-v3 .story-profile-roles { min-height: 0; }
+ .story-v3 .story-v3-milestone { padding: 22px 24px; font-size: 20px; }
+ .story-v3 .story-v3-leadership-intro { margin-bottom: 30px; }
+ .story-v3 .story-v3-actions .button { width: 100%; max-width: 300px; }
+}
+</style>
 </head>
-    <body>
+    <body class="our-story-v3-page">
         <div
             class="navbar w-nav"
             data-animation="default"
@@ -1090,38 +1155,10 @@
                 </div>
             </div>
         </div>
-        <div class="about-section section-spacing">
-            <div class="container w-container">
-                <div class="w-layout-grid grid-about-page">
-                    <div class="about-content" id="w-node-ddabcac1-4031-4a2b-ba87-7a0537312361-30d42b3d">
-                        <div class="section-title">
-                            <h1 class="inner-hero-tile">20 Years of Authentic Penang Flavours<br /></h1>
-                        </div>
-                        <p><strong>Since 2006 — Crafted with Passion, Made with Tradition</strong></p>
-                        <p>
-                            Founded in 2006 by Tuan Haji Mohd Rosidi Abdul Rashid, M'Dee began with a simple passion —
-                            bringing the authentic taste of Penang's famous Char Koay Teow into every kitchen.
-                            What started with a signature sauce gradually grew into a diverse range of sauces, cooking
-                            pastes and sambal, making authentic Penang-style cooking easier, faster and more convenient.
-                        </p>
-                        <p>
-                            As demand continued to grow, production expanded to PERDA Food Park in Tasik Gelugor,
-                            Penang. In 2021, MDEE PRIMA SDN. BHD. was incorporated to strengthen operations,
-                            expand production capabilities and bring the brand to greater heights.
-                        </p>
-                        <p>
-                            Building on this strong foundation, MDEE PRIMA introduced M'DEELICIOUS, a vibrant digital
-                            brand that has rapidly gained popularity through social media and online marketplaces,
-                            particularly TikTok Shop. With its growing online presence and viral attention,
-                            M'DEELICIOUS brings the authentic flavours of Penang to a new generation of food lovers
-                            across Malaysia.
-                        </p>
-                        <p
-                            class="founder-name"
-                            style="font-family: 'Segoe Print', 'Bradley Hand', cursive; font-size: 20px; line-height: 1.5; margin: 16px 0 0;"
-                        >Mohd Rosidi Abdul Rashid</p>
-                    </div>
-                    <div class="about-image-wrap">
+<main class="story-v3" id="story-v3">
+<section class="about-section section-spacing story-v3-hero" data-story-section="1"><div class="container w-container"><div class="w-layout-grid grid-about-page"><div class="about-content"><h1>20 Years of Authentic Penang Flavours</h1><p class="story-v3-subheading">Rooted in Tradition. Driven by Passion. Growing with a New Generation.</p><p>Our journey began in 2006 with a passion for bringing the authentic flavours of Penang into everyday kitchens.</p>
+<p>What started with M&#x27;DEE&#x27;s signature Char Koay Teow sauce has grown into a diverse range of sauces, cooking pastes and sambal, helping families and food businesses prepare their favourite Penang-inspired dishes with greater ease and convenience.</p>
+<p>Today, M&#x27;DEE continues its journey through MDEE PRIMA SDN. BHD., combining culinary experience, modern food production and a growing presence in digital commerce.</p><p class="story-v3-tagline">RAHSIA RASA ORI PENANG</p></div><div class="about-image-wrap">
                         <img
                             alt="M'Dee sauces and cooking pastes displayed in a factory kitchen setting"
                             class="about-image-2"
@@ -1145,14 +1182,16 @@
                                     skew(0, 0);
                             "
                         />
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="our-mission-section section-spacing">
-            <div class="container w-container">
-                <div class="w-layout-grid grid-mission">
-                    <div class="mission-image-wrap" id="w-node-_6458f0ff-95f6-3842-133d-957c05af1cf3-30d42b3d">
+                    </div></div></div></section>
+<section class="story-v3-section story-v3-heritage" data-story-section="2"><div class="container w-container"><div class="story-v3-reading"><h2>From Penang Roots to Kitchens Across Malaysia</h2><p>At M&#x27;DEE, we believe great food brings people together.</p>
+<p>Our products are inspired by the distinctive flavours of Penang&#x27;s food culture, where traditional recipes, carefully selected ingredients and a passion for cooking create unforgettable tastes.</p>
+<p>As demand grew, our operations expanded to PERDA Food Park in Tasik Gelugor, Penang. In 2021, MDEE PRIMA SDN. BHD. was incorporated to strengthen our business operations and support future growth.</p>
+<p>From our production facility, our team continues to prepare and pack M&#x27;DEE sauces, cooking pastes and sambal for customers who appreciate the familiar flavours of Penang.</p></div></div></section>
+<section class="story-v3-section story-v3-digital" data-story-section="3"><div class="container w-container"><div class="story-v3-reading"><h2>M&#x27;DEELICIOUS — Bringing Penang Flavours to a New Generation</h2><p>As shopping habits evolved, so did our approach to connecting with customers.</p>
+<p>M&#x27;DEELICIOUS was introduced as a modern digital brand, bringing M&#x27;DEE products closer to Malaysian households through online marketplaces, social media and digital content.</p>
+<p>With a focus on brand development, online marketing and customer engagement, M&#x27;DEELICIOUS has helped introduce our products to a wider audience.</p><p class="story-v3-milestone">Today, M&#x27;DEELICIOUS has achieved <strong>over 300,000 products sold</strong> through online platforms — an important milestone in our growing journey.</p><p>This achievement reflects the continued support of our customers and the dedication of the MDEE PRIMA team.</p>
+<p>While the way we connect with customers continues to evolve, our passion for authentic Penang flavours remains at the heart of everything we do.</p></div></div></section>
+<section class="our-mission-section section-spacing story-v3-commitment" data-story-section="4"><div class="container w-container"><div class="w-layout-grid grid-mission"><div class="mission-image-wrap" id="w-node-_6458f0ff-95f6-3842-133d-957c05af1cf3-30d42b3d">
                         <div id="w-node-_76e9b0ac-3da6-b014-4c03-0a4534fab2d5-30d42b3d">
                             <img
                                 alt="Steaming char koay teow and fried noodles with prawns"
@@ -1185,47 +1224,20 @@
                                 srcset="asset/story/mdee_our_story_ingredients.webp 377w"
                             />
                         </div>
-                    </div>
-                    <div class="mission-content" id="w-node-_822234be-c6a9-003a-7dfb-2808fe2df15b-30d42b3d">
-                        <div class="section-title">
-                            <h4 class="mission-title">
-                                Our commitment remains the same — authentic taste, consistent quality and the
-                                true flavours of Penang in every product.
-                            </h4>
-                            <p>
-                                Today, MDEE PRIMA continues to grow as a Malaysian food manufacturer,
-                                combining years of culinary experience with modern production, innovation
-                                and digital commerce. From our humble beginnings in 2006 to a growing
-                                digital food brand today, we remain committed to sharing the tastes of Penang.
-                                <br /><strong>RAHSIA RASA ORI PENANG</strong>
-                            </p>
-                        </div>
-                        <a class="button w-button" href="https://wa.me/601156976811" rel="noopener" target="_blank">Contact us</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="team-section section-spacing">
-            <div class="container w-container">
-                <div class="section-title text-center"><h2>Meet the founder</h2></div>
-                <div class="w-dyn-list">
-                    <div class="grid-team w-dyn-items" role="list">
-                        <div class="w-dyn-item" role="listitem">
-                            <a class="team-item w-inline-block" href="/our-story.html"
-                                ><img
-                                    alt="Tuan Haji Mohd Rosidi Abdul Rashid, founder of M'Dee"
-                                    class="team-image"
-                                    loading="eager"
-                                    src="asset/story/founder-rosidi.png"
-                                />
-                                <h5 class="team-title">Tuan Haji Mohd Rosidi Abdul Rashid</h5>
-                                <p>Founder, M’Dee · MDEE PRIMA SDN. BHD.</p></a
-                            >
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+                    </div><div class="mission-content"><h2>Authentic Taste. Consistent Quality. Made with Passion.</h2><p>Our commitment is simple: to make authentic Penang-inspired cooking more accessible, enjoyable and convenient.</p>
+<p>From our signature Char Koay Teow sauce to our cooking pastes and sambal, every product reflects our dedication to flavour, quality and customer satisfaction.</p>
+<p>Behind every M&#x27;DEE product is a team working together through preparation, production, packing and delivery.</p>
+<p>We believe our strength comes not only from the products we make, but also from the people and customers who continue to support our journey.</p><p class="story-v3-tagline">RAHSIA RASA ORI PENANG</p><a class="button w-button" href="https://wa.me/601156976811" rel="noopener" target="_blank">Contact us</a></div></div></div></section>
+<section class="team-section section-spacing story-v3-people" data-story-section="5"><div class="container w-container"><div class="story-v3-leadership-intro"><h2>The People Behind M&#x27;DEE &amp; M&#x27;DEELICIOUS</h2><p class="story-v3-subheading">One Heritage. Two Generations. One Vision.</p><p>Behind our journey are two generations sharing a common passion for food, entrepreneurship and the future of the M&#x27;DEE brand.</p>
+<p>One established the foundation of authentic Penang flavours. The other helped bring that heritage into the digital marketplace through M&#x27;DEELICIOUS.</p>
+<p>Together, they represent our commitment to preserving tradition while embracing new opportunities for growth.</p></div><div class="story-leaders-grid"><article class="story-profile" aria-labelledby="story-profile-name-0"><img class="story-profile-image" src="asset/story/founder-rosidi.png" width="1122" height="1402" alt="Tuan Haji Mohd Rosidi Abdul Rashid, Founder of M&#x27;DEE" loading="lazy" decoding="async"><h3 class="story-profile-name" id="story-profile-name-0">Tuan Haji Mohd Rosidi Abdul Rashid</h3><div class="story-profile-roles"><p>Founder, M&#x27;DEE</p><p>Director, MDEE PRIMA SDN. BHD.</p></div><div class="story-profile-bio"><p>As the founder of M&#x27;DEE, Tuan Haji Mohd Rosidi Abdul Rashid laid the foundation for the brand through his passion for authentic Penang flavours and the development of its signature sauces and cooking pastes.</p>
+<p>His experience and dedication continue to guide the company&#x27;s commitment to product quality, distinctive taste and long-term business development.</p></div></article><article class="story-profile" aria-labelledby="story-profile-name-1"><img class="story-profile-image" src="asset/story/IRFAN_PORTRAIT_APPROVED.webp" width="733" height="959" alt="Encik Muhammad Irfan bin Mohd Rosidi, Brand Development Lead of M&#x27;DEELICIOUS" loading="lazy" decoding="async"><h3 class="story-profile-name" id="story-profile-name-1">Encik Muhammad Irfan bin Mohd Rosidi</h3><div class="story-profile-roles"><p>Brand Development Lead, M&#x27;DEELICIOUS</p><p>Director, MDEE PRIMA SDN. BHD.</p></div><div class="story-profile-bio"><p>As the driving force behind the creation and development of M&#x27;DEELICIOUS, Encik Muhammad Irfan bin Mohd Rosidi has played an important role in bringing the M&#x27;DEE brand into the digital marketplace.</p>
+<p>Through brand development, digital marketing and online commerce, he continues to strengthen M&#x27;DEELICIOUS&#x27;s identity and connect its products with a new generation of customers.</p>
+<p>Together with the MDEE PRIMA team, he is committed to developing the brand&#x27;s online presence and supporting its future growth.</p></div></article></div></div></section>
+<section class="story-v3-section story-v3-closing" data-story-section="6"><div class="container w-container"><div class="story-v3-reading"><h2>Our Journey Continues</h2><p>From authentic Penang recipes to the growing world of digital commerce, our story is one of passion, teamwork and continuous progress.</p>
+<p>We remain proud of our heritage and grateful for every customer who has become part of our journey.</p><div class="story-v3-closing-lines"><p>M&#x27;DEE — Authentic Penang Flavours.</p>
+<p>M&#x27;DEELICIOUS — Bringing Those Flavours Closer to You.</p></div><div class="story-v3-actions"><a class="button w-button" href="/home-shop.html">Explore Our Products</a><a class="button w-button story-v3-secondary" href="/contact.html">Contact Us</a></div></div></div></section>
+</main>
         <section class="footer section-spacing-top mdee-footer-consistent">
         <div class="mdee-site-footer-inner">
           <div class="mdee-site-footer-grid">
