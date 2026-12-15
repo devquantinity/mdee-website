@@ -1073,6 +1073,33 @@
             #range { scroll-margin-top: 32px; }
         </style>
     <link rel="stylesheet" href="asset/site-footer.css">
+<style id="products-leadership-v3-style">
+/* Profile-only reuse of approved Our Story V3; catalogue/nav/footer unaffected. */
+.products-leadership-v3 .story-leaders-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 36px; max-width: 1120px; margin: 0 auto; align-items: stretch; }
+.products-leadership-v3 .story-profile { min-width: 0; display: flex; flex-direction: column; align-items: center; padding: 32px 28px; border: 1px solid #ead8cb; border-radius: 24px; background: #fff; }
+.products-leadership-v3 .story-profile-image { display: block; width: 100%; max-width: 360px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 50% 50% 18px 18px / 38% 38% 18px 18px; margin: 0 auto 28px; }
+.products-leadership-v3 .story-profile-name { font-size: clamp(24px,2.2vw,30px); line-height: 1.25; font-weight: 400; text-align: center; text-wrap: balance; width: 100%; min-height: 2.5em; margin: 0 0 16px; }
+.products-leadership-v3 .story-profile-roles { width: 100%; min-height: 58px; text-align: center; margin-bottom: 22px; }
+.products-leadership-v3 .story-profile-roles p { font-size: 15px; line-height: 1.65; margin: 0; color: #4a1014; }
+.products-leadership-v3 .section-title { max-width: 900px; margin: 0 auto 44px; }
+.products-leadership-v3 h2 { font-size: clamp(34px,3.7vw,50px); line-height: 1.13; margin: 0 0 24px; letter-spacing: -.015em; }
+.products-leadership-v3 .products-leadership-subtitle { font-size: 19px; line-height: 1.6; color: #4a1014; font-weight: 500; margin: 0; }
+.products-leadership-v3 .story-profile-roles { margin-bottom: 0; }
+@media (max-width: 991px) {
+ .products-leadership-v3 .story-profile { padding: 24px 18px; }
+ .products-leadership-v3 .story-leaders-grid { gap: 24px; }
+ .products-leadership-v3 .story-profile-image { max-width: 280px; }
+}
+@media (max-width: 767px) {
+ .products-leadership-v3 .story-leaders-grid { grid-template-columns: minmax(0,1fr); gap: 28px; max-width: 480px; }
+ .products-leadership-v3 .story-profile { padding: 26px 22px; }
+ .products-leadership-v3 .story-profile-image { max-width: 280px; }
+ .products-leadership-v3 .story-profile-name { min-height: 0; font-size: 26px; }
+ .products-leadership-v3 .story-profile-roles { min-height: 0; }
+ .products-leadership-v3 .products-leadership-subtitle { font-size: 18px; }
+ .products-leadership-v3 .section-title { margin-bottom: 30px; }
+}
+</style>
 </head>
     <body>
         <div
@@ -2233,44 +2260,7 @@
                 </div>
             </div>
         </div>
-        <div class="team-section section-spacing-bottom">
-            <div class="container w-container">
-                <div class="section-title text-center"><h2>Meet the founder</h2></div>
-                <div class="w-dyn-list">
-                    <div class="grid-team-page w-dyn-items" role="list">
-<!-- User-approved founder portrait reused from the Our Story project. -->
-                                                <div class="w-dyn-item" role="listitem">
-                            <a
-                                class="team-item w-inline-block"
-                                data-w-id="7469cc41-ab98-b6ac-f140-6b6a1baa7c5c"
-                                href="/our-story.html"
-                                ><div class="team-image-wrap">
-                                    <img
-                                        alt="Tuan Haji Mohd Rosidi Abdul Rashid, founder of M’Dee"
-                                        class="team-image round"
-                                        loading="eager"
-                                        src="asset/products/founder-mohd-rosidi.webp"
-                                        style="
-                                            -webkit-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0)
-                                                rotateY(0) rotateZ(0) skew(0, 0);
-                                            -moz-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            -ms-transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                            transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0)
-                                                rotateZ(0) skew(0, 0);
-                                        "
-                                    />
-                                </div>
-                                <h6 class="team-title">Tuan Haji Mohd Rosidi Abdul Rashid</h6>
-                                <p>Founder, M’DEE · MDEE PRIMA SDN. BHD.</p></a
-                            >
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </div>
+        <section class="team-section section-spacing-bottom products-leadership-v3" aria-labelledby="products-leadership-title"><div class="container w-container"><div class="section-title text-center"><h2 id="products-leadership-title">The People Behind M&#x27;DEE &amp; M&#x27;DEELICIOUS</h2><p class="products-leadership-subtitle">One Heritage. Two Generations. One Vision.</p></div><div class="story-leaders-grid"><article class="story-profile" aria-labelledby="story-profile-name-0"><img class="story-profile-image" src="asset/story/founder-rosidi.png" width="1122" height="1402" alt="Tuan Haji Mohd Rosidi Abdul Rashid, Founder of M&#x27;DEE" loading="lazy" decoding="async"><h3 class="story-profile-name" id="story-profile-name-0">Tuan Haji Mohd Rosidi Abdul Rashid</h3><div class="story-profile-roles"><p>Founder, M&#x27;DEE</p><p>Director, MDEE PRIMA SDN. BHD.</p></div></article><article class="story-profile" aria-labelledby="story-profile-name-1"><img class="story-profile-image" src="asset/story/IRFAN_PORTRAIT_APPROVED.webp" width="733" height="959" alt="Encik Muhammad Irfan bin Mohd Rosidi, Brand Development Lead of M&#x27;DEELICIOUS" loading="lazy" decoding="async"><h3 class="story-profile-name" id="story-profile-name-1">Encik Muhammad Irfan bin Mohd Rosidi</h3><div class="story-profile-roles"><p>Brand Development Lead, M&#x27;DEELICIOUS</p><p>Director, MDEE PRIMA SDN. BHD.</p></div></article></div></div></section>
         <section class="footer section-spacing-top mdee-footer-consistent">
         <div class="mdee-site-footer-inner">
           <div class="mdee-site-footer-grid">
