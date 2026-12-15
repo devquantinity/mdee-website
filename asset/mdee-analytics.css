@@ -1,0 +1,19 @@
+/* Analytics UI only: no changes to catalogue, recipe, header or footer styles. */
+#mdee-analytics-consent { position: relative; z-index: 2; margin: 0; padding: 20px 26px; background: #fbf4ea; color: #4a1014; border-block: 1px solid #ead8cb; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.55; }
+#mdee-analytics-consent[hidden] { display: none !important; }
+#mdee-analytics-consent .mdee-consent-inner { display: flex; align-items: center; gap: 24px; max-width: 1320px; margin: 0 auto; }
+#mdee-analytics-consent .mdee-consent-copy { flex: 1 1 600px; min-width: 0; }
+#mdee-analytics-consent h2 { margin: 0 0 5px; font: 700 18px/1.35 Arial, sans-serif; color: #4a1014; }
+#mdee-analytics-consent p { margin: 0; font: inherit; color: #4a1014; }
+#mdee-analytics-consent a { color: #4a1014; text-decoration: underline; }
+#mdee-analytics-consent .mdee-consent-actions { display: flex; flex: 0 1 auto; flex-wrap: wrap; gap: 10px; }
+#mdee-analytics-consent button { display: inline-block; min-height: 44px; padding: 10px 15px; border: 1px solid #4a1014; border-radius: 5px; background: #fffaf4; color: #4a1014; font: 600 14px/1.4 Arial, sans-serif; cursor: pointer; }
+#mdee-analytics-consent button:hover { background: #f0e0d2; }
+#mdee-analytics-consent :focus-visible, .mdee-privacy-links :focus-visible { outline: 3px solid #9c512f; outline-offset: 3px; }
+.mdee-privacy-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-top: 14px; font: 13px/1.5 Arial, sans-serif; }
+.mdee-privacy-links a, .mdee-privacy-links button { color: #4a1014; text-decoration: underline; }
+.mdee-privacy-links button { display: inline; margin: 0; padding: 6px 0; border: 0; background: none; font: inherit; cursor: pointer; }
+.mdee-privacy-links [hidden] { display: none !important; }
+@media (max-width: 991px) { #mdee-analytics-consent .mdee-consent-inner { display: block; } #mdee-analytics-consent .mdee-consent-actions { margin-top: 14px; } }
+@media (max-width: 599px) { #mdee-analytics-consent { padding: 18px 20px; } #mdee-analytics-consent .mdee-consent-actions { display: grid; grid-template-columns: 1fr 1fr; } #mdee-analytics-consent button { padding-inline: 8px; } }
+@media print { #mdee-analytics-consent, .mdee-privacy-links { display: none !important; } }
